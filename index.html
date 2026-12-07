@@ -755,11 +755,11 @@
                         </div>
                         <div class="space-y-3">
                             <div class="flex items-center justify-between py-2 border-b border-white/5">
-                                <span class="text-white/70 text-sm">Wednesday – Monday</span>
+                                <span class="text-white/70 text-sm">Friday – Wednesday</span>
                                 <span class="text-white font-medium text-sm">10:30 AM – 7:00 PM</span>
                             </div>
                             <div class="flex items-center justify-between py-2">
-                                <span class="text-white/70 text-sm">Tuesday</span>
+                                <span class="text-white/70 text-sm">Thursday</span>
                                 <span class="text-red-400 font-medium text-sm flex items-center gap-2">
                                     <span class="status-dot closed"></span> Closed
                                 </span>
@@ -905,8 +905,8 @@
             const mins = now.getHours() * 60 + now.getMinutes();
             const openMins = 10 * 60 + 30;
             const closeMins = 19 * 60;
-            const isTuesday = day === 2;
-            const isOpen = !isTuesday && mins >= openMins && mins < closeMins;
+            const isThursday = day === 4;
+            const isOpen = !isThursday && mins >= openMins && mins < closeMins;
 
             if (isOpen) {
                 const rem = closeMins - mins;
@@ -919,11 +919,11 @@
                         <span class="text-white/30">·</span>
                         <span class="text-white/50 text-sm">Closes in ${rh}h ${rm}m</span>
                     </div>`;
-            } else if (isTuesday) {
+            } else if (isThursday) {
                 el.innerHTML = `
                     <div class="flex items-center gap-2.5">
                         <span class="status-dot closed"></span>
-                        <span class="text-red-400 text-sm font-medium">Closed on Tuesdays</span>
+                        <span class="text-red-400 text-sm font-medium">Closed on Thursdays</span>
                     </div>`;
             } else {
                 el.innerHTML = `
