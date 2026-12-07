@@ -206,8 +206,11 @@
                 <div class="order-1 lg:order-2 reveal" style="transition-delay: 0.2s;">
                     <div class="relative">
                         <div class="absolute -top-6 -right-6 w-full h-full bg-rose-gold-pale/50 rounded-3xl -z-10"></div>
-                        <div class="rounded-3xl overflow-hidden shadow-2xl shadow-rose-gold/10">
-                            <video id="heroVideo" class="w-full h-[440px] sm:h-[520px] lg:h-[600px] object-cover" poster="/images/salon/salon-tour-poster.webp" muted loop playsinline preload="none" data-src="/images/salon/salon-tour.mp4" aria-label="Video tour inside The Blossom Studios beauty salon in Nehru Nagar, Ghaziabad"></video>
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-rose-gold/10">
+                            <video id="heroVideo" class="w-full h-[440px] sm:h-[520px] lg:h-[600px] object-cover" poster="/images/salon/salon-tour-poster.webp" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="none" data-src="/images/salon/salon-tour.mp4" aria-label="Video tour inside The Blossom Studios beauty salon in Nehru Nagar, Ghaziabad"></video>
+                            <button type="button" id="heroPlay" hidden class="absolute inset-0 m-auto w-16 h-16 rounded-full bg-white/85 hover:bg-white text-rose-gold shadow-xl flex items-center justify-center" aria-label="Play salon video tour">
+                                <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                            </button>
                         </div>
                         <div class="absolute -bottom-4 -left-4 sm:bottom-8 sm:-left-6 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-3">
                             <div class="w-12 h-12 rounded-full bg-rose-gold-pale flex items-center justify-center flex-shrink-0">
@@ -885,15 +888,29 @@
         updateLiveStatus();
         setInterval(updateLiveStatus, 60000);
 
-        // Hero video: load after the page, skip for reduced motion / data saver
-        window.addEventListener('load', () => {
+        // Hero video: start after the page loads. Phones in Low Power / Data Saver mode
+        // can block autoplay, so retry on the first tap or scroll and show a play button.
+        (function () {
             const v = document.getElementById('heroVideo');
-            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            const save = navigator.connection && navigator.connection.saveData;
-            if (!v || reduce || save) return;
-            v.src = v.dataset.src;
-            v.play().catch(() => {});
-        });
+            const btn = document.getElementById('heroPlay');
+            if (!v) return;
+            let started = false;
+            const tryPlay = () => {
+                if (started) return;
+                if (!v.getAttribute('src')) { v.src = v.dataset.src; }
+                v.muted = true; v.defaultMuted = true;
+                const p = v.play();
+                if (p && p.then) {
+                    p.then(() => { started = true; btn.hidden = true; })
+                     .catch(() => { btn.hidden = false; });
+                }
+            };
+            const start = () => { tryPlay(); ['touchstart', 'scroll', 'click'].forEach(ev =>
+                window.addEventListener(ev, tryPlay, { once: true, passive: true })); };
+            if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
+            btn.addEventListener('click', (e) => { e.stopPropagation(); started = false; tryPlay(); });
+            v.addEventListener('playing', () => { started = true; btn.hidden = true; });
+        })();
 
         // Gallery lightbox
         const galDialog = document.getElementById('galDialog');
