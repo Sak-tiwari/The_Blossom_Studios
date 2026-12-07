@@ -30,7 +30,7 @@
     <meta name="twitter:description" content="HD bridal makeup, keratin, hair spa, facials and value packages in Nehru Nagar, Ghaziabad.">
     <meta name="twitter:image" content="https://theblossomstudios.com/images/og-image.jpg">
 
-    <link rel="preload" as="image" href="/images/hero-hair-styling.webp" fetchpriority="high">
+    <link rel="preload" as="image" href="/images/salon/salon-tour-poster.webp" fetchpriority="high">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -41,7 +41,7 @@
           "name": "The Blossom Studios",
           "url": "https://theblossomstudios.com/",
           "logo": "https://theblossomstudios.com/images/logo.jpg",
-          "image": "https://theblossomstudios.com/images/og-image.jpg",
+          "image": ["https://theblossomstudios.com/images/og-image.jpg", "https://theblossomstudios.com/images/salon/styling-stations-gold-ceiling.webp", "https://theblossomstudios.com/images/salon/salon-interior-corridor.webp", "https://theblossomstudios.com/images/salon/private-treatment-cabins.webp"],
           "description": "Luxury beauty salon in Nehru Nagar, Ghaziabad offering HD bridal makeup, party makeup, keratin and smoothing, hair spa, facials, waxing, threading, manicure and pedicure.",
           "telephone": "+91-7703997425",
           "priceRange": "₹299 – ₹1,999",
@@ -116,6 +116,7 @@
                     <a href="#services" class="text-sm font-medium text-charcoal hover:text-rose-gold transition-colors duration-200">Services</a>
                     <a href="#packages" class="text-sm font-medium text-charcoal hover:text-rose-gold transition-colors duration-200">Packages</a>
                     <a href="#about" class="text-sm font-medium text-charcoal hover:text-rose-gold transition-colors duration-200">About Us</a>
+                    <a href="#gallery" class="text-sm font-medium text-charcoal hover:text-rose-gold transition-colors duration-200">Gallery</a>
                     <a href="#location" class="text-sm font-medium text-charcoal hover:text-rose-gold transition-colors duration-200">Location & Hours</a>
                     <a href="/faq/" class="text-sm font-medium text-charcoal hover:text-rose-gold transition-colors duration-200">FAQ</a>
                 </div>
@@ -148,6 +149,7 @@
                 <a href="#services" class="mobile-link text-3xl font-display font-medium text-charcoal hover:text-rose-gold transition-colors">Services</a>
                 <a href="#packages" class="mobile-link text-3xl font-display font-medium text-charcoal hover:text-rose-gold transition-colors">Packages</a>
                 <a href="#about" class="mobile-link text-3xl font-display font-medium text-charcoal hover:text-rose-gold transition-colors">About Us</a>
+                <a href="#gallery" class="mobile-link text-3xl font-display font-medium text-charcoal hover:text-rose-gold transition-colors">Gallery</a>
                 <a href="#location" class="mobile-link text-3xl font-display font-medium text-charcoal hover:text-rose-gold transition-colors">Location & Hours</a>
                 <a href="/faq/" class="mobile-link text-3xl font-display font-medium text-charcoal hover:text-rose-gold transition-colors">FAQ</a>
             </div>
@@ -203,15 +205,15 @@
                     <div class="relative">
                         <div class="absolute -top-6 -right-6 w-full h-full bg-rose-gold-pale/50 rounded-3xl -z-10"></div>
                         <div class="rounded-3xl overflow-hidden shadow-2xl shadow-rose-gold/10">
-                            <img src="/images/hero-hair-styling.webp" alt="Hair styling at The Blossom Studios beauty salon in Nehru Nagar, Ghaziabad" width="572" height="1024" fetchpriority="high" class="w-full h-[350px] sm:h-[450px] lg:h-[520px] object-cover">
+                            <video id="heroVideo" class="w-full h-[440px] sm:h-[520px] lg:h-[600px] object-cover" poster="/images/salon/salon-tour-poster.webp" muted loop playsinline preload="none" data-src="/images/salon/salon-tour.mp4" aria-label="Video tour inside The Blossom Studios beauty salon in Nehru Nagar, Ghaziabad"></video>
                         </div>
                         <div class="absolute -bottom-4 -left-4 sm:bottom-8 sm:-left-6 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-3">
                             <div class="w-12 h-12 rounded-full bg-rose-gold-pale flex items-center justify-center flex-shrink-0">
                                 <span class="iconify text-rose-gold text-2xl" data-icon="mdi:sparkles"></span>
                             </div>
                             <div>
-                                <p class="font-display font-semibold text-charcoal text-sm">Premium Quality</p>
-                                <p class="text-xs text-text-muted">Top-tier products only</p>
+                                <p class="font-display font-semibold text-charcoal text-sm">Our Real Studio</p>
+                                <p class="text-xs text-text-muted">Nehru Nagar, Ghaziabad</p>
                             </div>
                         </div>
                     </div>
@@ -531,10 +533,13 @@
                 <div class="reveal">
                     <div class="relative">
                         <div class="rounded-3xl overflow-hidden shadow-xl">
-                            <div class="w-full h-[350px] sm:h-[450px] flex flex-col items-center justify-center text-center gap-5 px-8" style="background:linear-gradient(145deg,#f8e8e4 0%,#e8c4b8 55%,#c98f7f 100%)">
-                                <img src="/images/logo.webp" width="154" height="155" alt="The Blossom Studios logo" loading="lazy" class="h-28 w-28 object-cover rounded-full shadow-lg ring-4 ring-white/70">
-                                <p class="font-display text-3xl text-charcoal">The Blossom Studios</p>
-                                <p class="text-sm text-charcoal-light tracking-widest uppercase">Nehru Nagar, Ghaziabad</p>
+                            <div class="relative w-full h-[380px] sm:h-[480px]">
+                                <img src="/images/salon/salon-interior-corridor.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Inside The Blossom Studios salon in Nehru Nagar, Ghaziabad, with styling chairs and gold mirror ceiling" class="absolute inset-0 w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                                <div class="absolute bottom-6 left-6 text-white">
+                                    <p class="font-display text-2xl">The Blossom Studios</p>
+                                    <p class="text-xs tracking-widest uppercase text-white/80">Nehru Nagar, Ghaziabad</p>
+                                </div>
                             </div>
                         </div>
                         <div class="absolute -bottom-6 -right-4 sm:-right-8 bg-rose-gold text-white rounded-2xl shadow-xl p-6 text-center">
@@ -580,6 +585,60 @@
             </div>
         </div>
     </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section id="gallery" class="py-20 sm:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                <p class="text-rose-gold font-medium text-sm tracking-widest uppercase mb-3">Take a Look Inside</p>
+                <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal tracking-tight mb-5">Our Salon in Nehru Nagar</h2>
+                <div class="decorative-line mx-auto mb-5"></div>
+                <p class="text-text-body leading-relaxed">Real photos of our studio: styling stations, private treatment cabins and the professional products we use.</p>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 reveal-stagger">
+                <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/styling-stations-gold-ceiling.webp" data-caption="Styling stations under our gold mirror ceiling">
+                    <img src="/images/salon/styling-stations-gold-ceiling.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Styling stations under our gold mirror ceiling at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Styling stations under our gold mirror ceiling</span>
+                </button>
+                <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/hair-colour-station.webp" data-caption="Hair colour station with shade chart">
+                    <img src="/images/salon/hair-colour-station.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Hair colour station with shade chart at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Hair colour station with shade chart</span>
+                </button>
+                <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/makeup-mirror-station.webp" data-caption="Makeup station with lit mirrors">
+                    <img src="/images/salon/makeup-mirror-station.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Makeup station with lit mirrors at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Makeup station with lit mirrors</span>
+                </button>
+                <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/reception-and-waiting-area.webp" data-caption="Reception and waiting area">
+                    <img src="/images/salon/reception-and-waiting-area.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Reception and waiting area at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Reception and waiting area</span>
+                </button>
+                <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/private-treatment-cabins.webp" data-caption="Private cabins for facials and waxing">
+                    <img src="/images/salon/private-treatment-cabins.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Private cabins for facials and waxing at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Private cabins for facials and waxing</span>
+                </button>
+                <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/facial-treatment-bed.webp" data-caption="Facial and skin treatment bed">
+                    <img src="/images/salon/facial-treatment-bed.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Facial and skin treatment bed at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Facial and skin treatment bed</span>
+                </button>
+                <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/pro-liss-keratin-products.webp" data-caption="Professional keratin and hair care products">
+                    <img src="/images/salon/pro-liss-keratin-products.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Professional keratin and hair care products at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Professional keratin and hair care products</span>
+                </button>
+                <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/towels-and-hair-products.webp" data-caption="Fresh towels and professional products">
+                    <img src="/images/salon/towels-and-hair-products.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Fresh towels and professional products at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Fresh towels and professional products</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <dialog id="galDialog" class="backdrop:bg-black/80 bg-transparent p-0 max-w-[92vw] max-h-[92vh]">
+        <figure class="relative">
+            <img id="galImg" alt="" class="max-h-[85vh] max-w-[92vw] rounded-xl object-contain">
+            <figcaption id="galCap" class="text-white text-sm text-center mt-3"></figcaption>
+            <button type="button" id="galClose" class="absolute top-2 right-2 w-10 h-10 rounded-full bg-black/60 text-white text-xl" aria-label="Close photo">✕</button>
+        </figure>
+    </dialog>
 
     <!-- ===== LOCATION & CONTACT SECTION ===== -->
     <section id="location" class="py-20 sm:py-28 bg-charcoal text-white relative overflow-hidden">
@@ -823,6 +882,27 @@
         }
         updateLiveStatus();
         setInterval(updateLiveStatus, 60000);
+
+        // Hero video: load after the page, skip for reduced motion / data saver
+        window.addEventListener('load', () => {
+            const v = document.getElementById('heroVideo');
+            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const save = navigator.connection && navigator.connection.saveData;
+            if (!v || reduce || save) return;
+            v.src = v.dataset.src;
+            v.play().catch(() => {});
+        });
+
+        // Gallery lightbox
+        const galDialog = document.getElementById('galDialog');
+        const galImg = document.getElementById('galImg');
+        const galCap = document.getElementById('galCap');
+        document.querySelectorAll('.gal-item').forEach(btn => btn.addEventListener('click', () => {
+            galImg.src = btn.dataset.full; galImg.alt = btn.dataset.caption; galCap.textContent = btn.dataset.caption;
+            galDialog.showModal();
+        }));
+        document.getElementById('galClose').addEventListener('click', () => galDialog.close());
+        galDialog.addEventListener('click', e => { if (e.target === galDialog) galDialog.close(); });
     </script>
 </body>
 </html>
