@@ -283,3 +283,9 @@ main:focus { outline: none; box-shadow: none; }
         details.faq summary::after { content: "+"; color: #9A5560; font-size: 1.4rem; line-height: 1; }
         details.faq[open] summary::after { content: "–"; }
         details.faq p { margin-top: .75rem; color: #555555; line-height: 1.8; }
+
+/* ===== Mobile sticky booking bar ===== */
+@media (max-width: 767px) {
+    body { padding-bottom: 4.75rem; }
+    #backToTop { bottom: 5.75rem !important; }
+}
