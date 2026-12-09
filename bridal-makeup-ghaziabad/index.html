@@ -24,11 +24,9 @@
     <meta name="twitter:title" content="Bridal Makeup in Ghaziabad | HD Bridal Makeup | The Blossom Studios">
     <meta name="twitter:description" content="HD bridal makeup in Nehru Nagar, Ghaziabad for weddings, engagements, mehendi and receptions, plus hairstyling and saree draping. Book on WhatsApp: +91 77039 97425.">
     <meta name="twitter:image" content="https://theblossomstudios.com/images/og-image.jpg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/css/styles.css">
-    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js" defer></script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -83,7 +81,7 @@
           "name": "How early should I book bridal makeup in Ghaziabad?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "As soon as your wedding dates are final. The wedding season, roughly November to February, fills up first, so book a few weeks to a couple of months ahead to get the time slot you want."
+            "text": "As soon as your wedding dates are final. The wedding season, roughly November to February, tends to be busy, so booking early gives you the best choice of time slots."
           }
         },
         {
@@ -125,7 +123,8 @@
     </script>
 </head>
 <body class="bg-cream text-charcoal">
-    <nav class="sticky top-0 z-50 bg-cream/95 backdrop-blur-md border-b border-border-light">
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <nav aria-label="Main" class="sticky top-0 z-50 bg-cream/95 backdrop-blur-md border-b border-border-light">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="flex items-center justify-between h-16 sm:h-20">
                 <a href="/" class="flex items-center gap-3">
@@ -140,9 +139,9 @@
                     <a href="/facial-ghaziabad/" class="text-sm font-medium text-charcoal hover:text-rose-gold">Facials</a>
                     <a href="/faq/" class="text-sm font-medium text-charcoal hover:text-rose-gold">FAQ</a>
                 </div>
-                <a href="https://wa.me/917703997425?text=Hi%20The%20Blossom%20Studios%21%20I%20would%20like%20a%20quote%20for%20bridal%20makeup." target="_blank" rel="noopener noreferrer" class="btn-primary hidden sm:inline-flex bg-rose-gold hover:bg-rose-gold-dark text-white text-sm font-medium px-6 py-2.5 rounded-full transition-all duration-300">Book on WhatsApp</a>
+                <a href="https://wa.me/917703997425?text=Hi%20The%20Blossom%20Studios%21%20I%20would%20like%20a%20quote%20for%20bridal%20makeup." target="_blank" rel="noopener noreferrer" class="btn-primary hidden sm:inline-flex bg-rose-gold hover:bg-rose-gold-dark text-white text-sm font-medium px-6 py-2.5 rounded-full transition-all duration-300">Book on WhatsApp<span class="sr-only"> (opens WhatsApp in a new tab)</span></a>
             </div>
-            <div class="lg:hidden flex gap-5 overflow-x-auto pb-3 -mt-1 text-sm font-medium whitespace-nowrap">
+            <div class="lg:hidden flex gap-5 overflow-x-auto pb-3 -mt-1 text-sm font-medium whitespace-nowrap" role="group" aria-label="Page links">
                 <a href="/#services" class="text-charcoal">Services</a>
                 <a href="/#packages" class="text-charcoal">Packages</a>
                 <a href="/bridal-makeup-ghaziabad/" class="text-charcoal">Bridal</a>
@@ -153,14 +152,14 @@
         </div>
     </nav>
 
-    <main>
+    <main id="main" tabindex="-1">
         <header class="bg-blush py-14 sm:py-20">
             <div class="max-w-3xl mx-auto px-5 sm:px-8">
                 <nav aria-label="Breadcrumb" class="text-sm text-text-muted mb-6"><a href="/" class="hover:text-rose-gold">The Blossom Studios</a> <span class="mx-1.5">/</span> <span class="text-charcoal">Bridal Makeup in Ghaziabad</span></nav>
                 <p class="text-rose-gold font-medium text-sm tracking-widest uppercase mb-3">HD Bridal Makeup · Nehru Nagar</p>
                 <h1 class="font-display text-4xl sm:text-5xl font-medium leading-tight tracking-tight text-charcoal mb-5">Bridal Makeup in Ghaziabad</h1>
                 <div class="decorative-line mb-6"></div>
-                <p class="text-text-body text-lg leading-relaxed">HD bridal makeup that looks natural in person and flawless on camera, for your wedding day and every function around it.</p>
+                <p class="text-text-body text-lg leading-relaxed">HD bridal makeup planned around your outfit, skin type and the look you want, for your wedding day and the functions around it.</p>
                 <p class="text-sm text-text-muted mt-4">At <a href="/" class="text-rose-gold underline underline-offset-2">The Blossom Studios</a>, luxury beauty salon in Nehru Nagar, Ghaziabad.</p>
             </div>
         </header>
@@ -169,13 +168,13 @@
                 <img src="/images/salon/makeup-mirror-station.webp" width="900" height="1200" alt="Makeup station with lit mirrors at The Blossom Studios, Nehru Nagar, Ghaziabad" class="w-full h-[320px] sm:h-[420px] object-cover rounded-3xl shadow-xl" fetchpriority="high">
                 <figcaption class="text-xs text-text-muted mt-2 text-center">Makeup station with lit mirrors at The Blossom Studios, Nehru Nagar, Ghaziabad</figcaption>
             </figure>
-            <p>Your wedding photos will be with you for life, so the makeup has to look right in person, under strong stage lights and in close-up camera shots. At <strong>The Blossom Studios in Nehru Nagar, Ghaziabad</strong>, our HD bridal makeup gives you skin that looks smooth and natural, not heavy or cakey, and stays put from the pheras to the vidaai.</p>
+            <p>Your wedding photos will be with you for life, so the makeup has to look right in person, under strong stage lights and in close-up camera shots. At <strong>The Blossom Studios in Nehru Nagar, Ghaziabad</strong>, our HD bridal makeup aims for a smooth, natural finish rather than a heavy one, and is planned around how you want to look and feel on the day.</p>
 
             <h2>Our HD bridal makeup</h2>
             <p>HD (high-definition) makeup uses fine, light-reflecting products that look seamless on high-resolution cameras. Every bride's look is planned around:</p>
             <ul>
                 <li><strong>Your outfit and jewellery.</strong> Lehenga colour, embroidery and the metal of your jewellery decide the eye and lip palette.</li>
-                <li><strong>Your skin type and tone.</strong> Oily, dry or combination skin each needs different prep and base products so the makeup lasts in Ghaziabad's weather.</li>
+                <li><strong>Your skin type and tone.</strong> Oily, dry or combination skin each needs different prep and base products so the makeup suits the weather and your skin.</li>
                 <li><strong>The function and the time of day.</strong> A day phera, an evening reception and a sangeet each call for different intensity.</li>
                 <li><strong>What you like.</strong> Classic red-and-gold, soft glam, dewy natural or bold smoky eyes: tell us and we will build it with you.</li>
             </ul>
@@ -190,19 +189,18 @@
             <p>Makeup sits best on well-prepared skin. In the weeks before the wedding, a course of <a href="/facial-ghaziabad/">facials</a>, waxing, threading, manicure and pedicure, plus a <a href="/keratin-treatment-ghaziabad/">deep hair spa or keratin treatment</a>, helps your skin and hair look their best on the day. Ask us to plan a pre-bridal schedule around your dates.</p>
 
             <h2>Prices</h2>
-            <p>Makeup and styling services start from <strong>₹1,499</strong>. Bridal makeup is quoted per bride, based on the look and the number of functions. WhatsApp us your dates and functions and we will send a clear, all-inclusive quote with no hidden charges.</p>
+            <p>Makeup and styling services start from <strong>₹1,499</strong>. Bridal makeup is quoted per bride, based on the look and the number of functions. WhatsApp us your dates and functions and we will send you a quote in writing before you book, so you know what is included.</p>
 
-            <h2>Why brides choose The Blossom Studios</h2>
+            <h2>Booking and what to tell us</h2>
             <ul>
-                <li>Premium, international beauty products</li>
-                <li>Trained, certified makeup artists</li>
-                <li>Strict hygiene: sanitised tools and clean brushes for every client</li>
-                <li>Easy to reach in Nehru Nagar, Ghaziabad, opposite Balaji Apartments</li>
+                <li>Makeup, hairstyling, saree draping and pre-bridal services are all available at one salon in Nehru Nagar, Ghaziabad, opposite Balaji Apartments.</li>
+                <li>Tell us in advance about any skin allergies, sensitivities or reactions to products so we can plan around them. Makeup results and how long they last depend on your skin, the weather and the occasion.</li>
+                <li>Advance payments and cancellations are covered in our <a href="/refund-policy/">Cancellation &amp; Refund Policy</a>.</li>
             </ul>
 
             <h2>Bridal makeup FAQs</h2>
             <div class="mt-4">
-                <details class="faq"><summary>How early should I book bridal makeup in Ghaziabad?</summary><p>As soon as your wedding dates are final. The wedding season, roughly November to February, fills up first, so book a few weeks to a couple of months ahead to get the time slot you want.</p></details>
+                <details class="faq"><summary>How early should I book bridal makeup in Ghaziabad?</summary><p>As soon as your wedding dates are final. The wedding season, roughly November to February, tends to be busy, so booking early gives you the best choice of time slots.</p></details>
                 <details class="faq"><summary>How much does bridal makeup cost at The Blossom Studios?</summary><p>Makeup and styling at The Blossom Studios start from ₹1,499. The bridal price depends on the look and on how many functions you need covered, so WhatsApp us on +91 77039 97425 for an exact quote.</p></details>
                 <details class="faq"><summary>Do you do makeup for the engagement, mehendi and reception too?</summary><p>Yes. Along with the wedding look we do engagement, roka, mehendi, haldi, sangeet, cocktail and reception looks, plus party makeup for family members.</p></details>
                 <details class="faq"><summary>Is saree or lehenga draping included?</summary><p>Saree draping and hairstyling are available, and our Party Princess package (₹1,499) includes saree draping, party makeup and hairstyling. Tell us what you need when you book and we will include it in your quote.</p></details>
@@ -213,52 +211,66 @@
                 <h2 class="font-display text-2xl sm:text-3xl mb-3">Book your appointment</h2>
                 <p class="text-white/70 mb-6">Call or WhatsApp <a href="tel:+917703997425" class="text-white font-semibold">+91 77039 97425</a>. Open Friday – Wednesday, 10:30 AM – 7:00 PM (closed Thursday).</p>
                 <div class="flex flex-col sm:flex-row gap-3 justify-center">
-                    <a href="https://wa.me/917703997425?text=Hi%20The%20Blossom%20Studios%21%20I%20would%20like%20a%20quote%20for%20bridal%20makeup." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1fb855] text-white font-medium px-7 py-3.5 rounded-full"><span class="iconify text-xl" data-icon="mdi:whatsapp"></span> Chat on WhatsApp</a>
-                    <a href="tel:+917703997425" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white font-medium px-7 py-3.5 rounded-full"><span class="iconify text-xl" data-icon="mdi:phone"></span> Call +91 77039 97425</a>
+                    <a href="https://wa.me/917703997425?text=Hi%20The%20Blossom%20Studios%21%20I%20would%20like%20a%20quote%20for%20bridal%20makeup." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#0F7B3F] hover:bg-[#0B6232] text-white font-medium px-7 py-3.5 rounded-full"><svg class="icon text-xl" aria-hidden="true"><use href="/assets/icons.svg#whatsapp"/></svg> Chat on WhatsApp</a>
+                    <a href="tel:+917703997425" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white font-medium px-7 py-3.5 rounded-full"><svg class="icon text-xl" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg> Call +91 77039 97425</a>
                 </div>
+                <p class="text-xs text-white/70 mt-5 max-w-xl mx-auto">By messaging or calling us you agree that we may use your number and message to reply and manage your booking, as described in our <a href="/privacy-policy/" class="underline underline-offset-2 text-white">Privacy Policy</a>. WhatsApp is run by Meta and has its own terms.</p>
             </div>
         </article>
     </main>
 
     <!-- ===== FOOTER ===== -->
-    <footer class="bg-[#1a1a1a] text-white/60 pt-14 pb-10">
+    <footer class="bg-[#1a1a1a] text-white/70 pt-14 pb-10">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
-            <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
                 <div>
                     <a href="/" class="flex items-center gap-3 mb-4">
-                        <img src="/images/logo.webp" width="154" height="155" alt="The Blossom Studios logo" loading="lazy" class="h-10 w-10 object-cover rounded-full">
+                        <img src="/images/logo.webp" width="154" height="155" alt="" loading="lazy" class="h-10 w-10 object-cover rounded-full">
                         <span class="font-display text-lg text-white">The Blossom Studios</span>
                     </a>
-                    <p class="text-sm leading-relaxed">Luxury beauty salon in Nehru Nagar, Ghaziabad for bridal makeup, hair, skin and beauty care.</p>
+                    <p class="text-sm leading-relaxed">Beauty salon in Nehru Nagar, Ghaziabad for bridal makeup, hair, skin and beauty care.</p>
                 </div>
                 <div>
                     <h2 class="font-display text-white text-base mb-4">Visit Us</h2>
                     <address class="not-italic text-sm leading-relaxed">168 2nd, Opposite Balaji Apartments, B Block, Pocket A, Nehru Nagar II, Nehru Nagar, Ghaziabad, Uttar Pradesh 201016</address>
-                    <p class="text-sm mt-3">Phone / WhatsApp: <a href="tel:+917703997425" class="text-white hover:text-rose-gold-light font-medium">+91 77039 97425</a></p>
+                    <p class="text-sm mt-3">Phone / WhatsApp: <a href="tel:+917703997425" class="text-white underline underline-offset-2 font-medium">+91 77039 97425</a></p>
                 </div>
                 <div>
                     <h2 class="font-display text-white text-base mb-4">Opening Hours</h2>
                     <p class="text-sm">Friday – Wednesday: 10:30 AM – 7:00 PM</p>
                     <p class="text-sm">Thursday: Closed</p>
-                    <a href="https://www.google.com/maps?q=The+Blossom+Studios,+168+2nd,+opposite+of+Balaji+Apartments,+B+Block,+Pocket+A,+Nehru+Nagar+II,+Nehru+Nagar,+Ghaziabad,+Uttar+Pradesh+201016&ftid=0x390cf19b91edec17:0xfe1c084047d3e045&entry=gps" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm text-white hover:text-rose-gold-light mt-3"><span class="iconify" data-icon="mdi:directions"></span> Get directions</a>
+                    <a href="https://www.google.com/maps?q=The+Blossom+Studios,+168+2nd,+opposite+of+Balaji+Apartments,+B+Block,+Pocket+A,+Nehru+Nagar+II,+Nehru+Nagar,+Ghaziabad,+Uttar+Pradesh+201016&ftid=0x390cf19b91edec17:0xfe1c084047d3e045&entry=gps" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm text-white underline underline-offset-2 mt-3"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#directions"/></svg> Get directions<span class="sr-only"> (opens Google Maps in a new tab)</span></a>
                 </div>
                 <div>
                     <h2 class="font-display text-white text-base mb-4">Explore</h2>
                     <ul class="space-y-2 text-sm">
-                        <li><a href="/bridal-makeup-ghaziabad/" class="hover:text-rose-gold-light">Bridal Makeup in Ghaziabad</a></li>
-                        <li><a href="/keratin-treatment-ghaziabad/" class="hover:text-rose-gold-light">Keratin Treatment in Ghaziabad</a></li>
-                        <li><a href="/facial-ghaziabad/" class="hover:text-rose-gold-light">Facials in Ghaziabad</a></li>
-                        <li><a href="/#packages" class="hover:text-rose-gold-light">Packages &amp; Prices</a></li>
-                        <li><a href="/faq/" class="hover:text-rose-gold-light">FAQ</a></li>
+                        <li><a href="/bridal-makeup-ghaziabad/" class="hover:text-white underline underline-offset-2">Bridal Makeup in Ghaziabad</a></li>
+                        <li><a href="/keratin-treatment-ghaziabad/" class="hover:text-white underline underline-offset-2">Keratin Treatment in Ghaziabad</a></li>
+                        <li><a href="/facial-ghaziabad/" class="hover:text-white underline underline-offset-2">Facials in Ghaziabad</a></li>
+                        <li><a href="/#packages" class="hover:text-white underline underline-offset-2">Packages &amp; Prices</a></li>
+                        <li><a href="/faq/" class="hover:text-white underline underline-offset-2">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="font-display text-white text-base mb-4">Legal</h2>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="/privacy-policy/" class="hover:text-white underline underline-offset-2">Privacy Policy</a></li>
+                        <li><a href="/terms/" class="hover:text-white underline underline-offset-2">Terms &amp; Conditions</a></li>
+                        <li><a href="/cookie-policy/" class="hover:text-white underline underline-offset-2">Cookie Policy</a></li>
+                        <li><a href="/refund-policy/" class="hover:text-white underline underline-offset-2">Cancellation &amp; Refund Policy</a></li>
+                        <li><a href="/accessibility/" class="hover:text-white underline underline-offset-2">Accessibility</a></li>
                     </ul>
                 </div>
             </div>
-            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mt-12 pt-8 border-t border-white/10">
-                <p class="text-xs">© 2026 The Blossom Studios, Ghaziabad. All rights reserved.</p>
-                <a href="https://www.instagram.com/the_blossom_studios/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border border-white/10 hover:border-rose-gold hover:bg-rose-gold/10 hover:text-rose-gold flex items-center justify-center transition-all duration-300" aria-label="The Blossom Studios on Instagram">
-                    <span class="iconify text-lg" data-icon="mdi:instagram"></span>
+            <div class="mt-12 pt-8 border-t border-white/10 grid gap-6 sm:grid-cols-[1fr_auto] items-start">
+                <div class="text-xs leading-relaxed space-y-1.5">
+                    <p>&copy; 2026 The Blossom Studios, Nehru Nagar, Ghaziabad. All rights reserved. Website: <a href="https://theblossomstudios.com/" class="underline underline-offset-2 hover:text-white">theblossomstudios.com</a>.</p>
+                    <p>Prices are in Indian rupees (INR) and are confirmed at booking. Service results vary from person to person.</p>
+                    <p>Names of third-party brands and products mentioned on this site belong to their respective owners; we are not affiliated with or endorsed by them.</p>
+                </div>
+                <a href="https://www.instagram.com/the_blossom_studios/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 rounded-full border border-white/20 hover:border-white hover:bg-white/10 hover:text-white flex items-center justify-center" aria-label="The Blossom Studios on Instagram (opens in a new tab)">
+                    <svg class="icon text-lg" aria-hidden="true"><use href="/assets/icons.svg#instagram"/></svg>
                 </a>
-                <p class="text-xs">Made with <span class="text-rose-gold">♥</span> in Ghaziabad</p>
             </div>
         </div>
     </footer>

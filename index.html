@@ -87,30 +87,21 @@
       ]
     }
     </script>
-
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js" defer></script>
+    <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 
     <link rel="stylesheet" href="/assets/css/styles.css">
 </head>
 
 <body class="bg-cream text-charcoal">
-
-    <!-- ===== OFFER BANNER ===== -->
-    <div class="offer-banner">
-        <div class="offer-track" id="offerTrack"></div>
-    </div>
+    <a href="#main" class="skip-link">Skip to main content</a>
 
     <!-- ===== NAVIGATION ===== -->
-    <nav id="navbar" class="sticky top-0 z-50 transition-all duration-300 bg-cream/80 backdrop-blur-md">
+    <nav aria-label="Main" id="navbar" class="sticky top-0 z-50 transition-all duration-300 bg-cream/80 backdrop-blur-md">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="flex items-center justify-between h-16 sm:h-20">
                 <a href="#home" class="flex-shrink-0 flex items-center gap-3">
-                    <img src="/images/logo.webp" width="154" height="155" alt="The Blossom Studios Logo" class="h-11 sm:h-13 w-auto object-contain rounded-full">
+                    <img src="/images/logo.webp" width="154" height="155" alt="The Blossom Studios home" class="h-11 sm:h-13 w-auto object-contain rounded-full">
                     <span class="hidden sm:block font-display text-lg font-semibold text-charcoal tracking-tight">The Blossom Studios</span>
                 </a>
                 <div class="hidden md:flex items-center gap-8">
@@ -126,8 +117,8 @@
                     <a href="#location" class="hidden sm:inline-flex btn-primary bg-rose-gold hover:bg-rose-gold-dark text-white text-sm font-medium px-6 py-2.5 rounded-full transition-all duration-300 hover:shadow-lg hover:shadow-rose-gold/25 active:scale-95">
                         Book Appointment
                     </a>
-                    <button id="menuBtn" class="md:hidden w-10 h-10 flex items-center justify-center rounded-full hover:bg-blush transition-colors" aria-label="Open menu">
-                        <span class="iconify text-2xl text-charcoal" data-icon="mdi:menu"></span>
+                    <button id="menuBtn" class="md:hidden w-11 h-11 flex items-center justify-center rounded-full hover:bg-blush transition-colors" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+                        <svg class="icon text-2xl text-charcoal" aria-hidden="true"><use href="/assets/icons.svg#menu"/></svg>
                     </button>
                 </div>
             </div>
@@ -135,15 +126,15 @@
     </nav>
 
     <!-- ===== MOBILE MENU ===== -->
-    <div id="mobileMenu" class="mobile-menu fixed inset-0 z-[60] bg-cream">
+    <div id="mobileMenu" class="mobile-menu fixed inset-0 z-[60] bg-cream" role="dialog" aria-modal="true" aria-label="Menu" inert>
         <div class="flex flex-col h-full px-6 py-6">
             <div class="flex items-center justify-between mb-12">
                 <a href="#home" class="flex items-center gap-3">
-                    <img src="/images/logo.webp" width="154" height="155" alt="The Blossom Studios Logo" class="h-10 w-auto object-contain rounded-full">
+                    <img src="/images/logo.webp" width="154" height="155" alt="" class="h-10 w-auto object-contain rounded-full">
                     <span class="font-display text-base font-semibold text-charcoal">The Blossom Studios</span>
                 </a>
-                <button id="closeMenuBtn" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-blush transition-colors" aria-label="Close menu">
-                    <span class="iconify text-2xl text-charcoal" data-icon="mdi:close"></span>
+                <button id="closeMenuBtn" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-blush transition-colors" aria-label="Close menu">
+                    <svg class="icon text-2xl text-charcoal" aria-hidden="true"><use href="/assets/icons.svg#close"/></svg>
                 </button>
             </div>
             <div class="flex flex-col gap-6">
@@ -163,6 +154,7 @@
         </div>
     </div>
 
+    <main id="main" tabindex="-1">
     <!-- ===== HERO SECTION ===== -->
     <section id="home" class="bg-cream" style="min-height: calc(100vh - 104px); padding-top: 2rem; padding-bottom: 2rem;">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
@@ -175,46 +167,36 @@
                         <span class="text-rose-gold italic">in Ghaziabad</span>
                     </h1>
                     <p class="text-text-body text-base sm:text-lg leading-relaxed max-w-lg mb-10">
-                        The Blossom Studios is your neighbourhood salon in Nehru Nagar, Ghaziabad for <a href="/bridal-makeup-ghaziabad/" class="text-rose-gold underline underline-offset-2">HD bridal makeup</a>, <a href="/keratin-treatment-ghaziabad/" class="text-rose-gold underline underline-offset-2">keratin &amp; hair spa</a> and <a href="/facial-ghaziabad/" class="text-rose-gold underline underline-offset-2">glowing facials</a>, with premium products at transparent prices.
+                        The Blossom Studios is your neighbourhood salon in Nehru Nagar, Ghaziabad for <a href="/bridal-makeup-ghaziabad/" class="text-rose-gold underline underline-offset-2">HD bridal makeup</a>, <a href="/keratin-treatment-ghaziabad/" class="text-rose-gold underline underline-offset-2">keratin &amp; hair spa</a> and <a href="/facial-ghaziabad/" class="text-rose-gold underline underline-offset-2">glowing facials</a>, with clear prices shown up front.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4">
                         <a href="https://wa.me/917703997425?text=Hi%20The%20Blossom%20Studios!%20I'd%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="btn-primary inline-flex items-center justify-center gap-2 bg-rose-gold hover:bg-rose-gold-dark text-white font-medium px-8 py-4 rounded-full transition-all duration-300 hover:shadow-xl hover:shadow-rose-gold/25 active:scale-95 text-base">
                             Book Your Visit
-                            <span class="iconify text-xl" data-icon="mdi:arrow-right"></span>
-                        </a>
+                            <svg class="icon text-xl" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg>
+                        <span class="sr-only"> (opens in a new tab)</span></a>
                         <a href="#services" class="inline-flex items-center justify-center gap-2 border-2 border-border-soft hover:border-rose-gold text-charcoal font-medium px-8 py-4 rounded-full transition-all duration-300 hover:text-rose-gold active:scale-95 text-base">
                             View Services
                         </a>
                     </div>
-                    <div class="flex items-center gap-6 mt-10 pt-8 border-t border-border-light">
-                        <div class="text-center">
-                            <p class="font-display text-2xl font-semibold text-charcoal">500+</p>
-                            <p class="text-xs text-text-muted mt-0.5">Happy Clients</p>
-                        </div>
-                        <div class="w-px h-10 bg-border-soft"></div>
-                        <div class="text-center">
-                            <p class="font-display text-2xl font-semibold text-charcoal">5+</p>
-                            <p class="text-xs text-text-muted mt-0.5">Years Experience</p>
-                        </div>
-                        <div class="w-px h-10 bg-border-soft"></div>
-                        <div class="text-center">
-                            <p class="font-display text-2xl font-semibold text-charcoal">5.0</p>
-                            <p class="text-xs text-text-muted mt-0.5">★ Google Rating</p>
-                        </div>
-                    </div>
+                    <ul class="flex flex-wrap items-center gap-x-8 gap-y-4 mt-10 pt-8 border-t border-border-light">
+                        <li><p class="font-display text-2xl font-semibold text-charcoal">Nehru Nagar</p><p class="text-xs text-text-muted mt-0.5">Ghaziabad, UP</p></li>
+                        <li><p class="font-display text-2xl font-semibold text-charcoal">Fri – Wed</p><p class="text-xs text-text-muted mt-0.5">10:30 AM – 7:00 PM</p></li>
+                        <li><p class="font-display text-2xl font-semibold text-charcoal">From ₹599</p><p class="text-xs text-text-muted mt-0.5">Value packages</p></li>
+                    </ul>
                 </div>
                 <div class="order-1 lg:order-2 reveal" style="transition-delay: 0.2s;">
                     <div class="relative">
                         <div class="absolute -top-6 -right-6 w-full h-full bg-rose-gold-pale/50 rounded-3xl -z-10"></div>
                         <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-rose-gold/10">
                             <video id="heroVideo" class="w-full h-[440px] sm:h-[520px] lg:h-[600px] object-cover" poster="/images/salon/salon-tour-poster.webp" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="none" data-src="/images/salon/salon-tour.mp4" aria-label="Video tour inside The Blossom Studios beauty salon in Nehru Nagar, Ghaziabad"></video>
+                            <button type="button" id="heroToggle" class="absolute bottom-3 right-3 w-11 h-11 rounded-full bg-white/90 hover:bg-white text-charcoal shadow flex items-center justify-center" aria-label="Pause video"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg></button>
                             <button type="button" id="heroPlay" hidden class="absolute inset-0 m-auto w-16 h-16 rounded-full bg-white/85 hover:bg-white text-rose-gold shadow-xl flex items-center justify-center" aria-label="Play salon video tour">
                                 <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                             </button>
                         </div>
                         <div class="absolute -bottom-4 -left-4 sm:bottom-8 sm:-left-6 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-3">
                             <div class="w-12 h-12 rounded-full bg-rose-gold-pale flex items-center justify-center flex-shrink-0">
-                                <span class="iconify text-rose-gold text-2xl" data-icon="mdi:sparkles"></span>
+                                <svg class="icon text-rose-gold text-2xl" aria-hidden="true"><use href="/assets/icons.svg#sparkles"/></svg>
                             </div>
                             <div>
                                 <p class="font-display font-semibold text-charcoal text-sm">Our Real Studio</p>
@@ -234,22 +216,22 @@
                 <p class="text-rose-gold font-medium text-sm tracking-widest uppercase mb-3">What We Offer</p>
                 <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal tracking-tight mb-5">Our Services</h2>
                 <div class="decorative-line mx-auto mb-5"></div>
-                <p class="text-text-body leading-relaxed">From stunning bridal transformations to everyday beauty rituals, we offer a complete range of premium services tailored just for you.</p>
+                <p class="text-text-body leading-relaxed">From bridal makeup to everyday beauty care, we offer hair, makeup and skin &amp; beauty services, with prices shown up front.</p>
             </div>
 
             <div class="grid md:grid-cols-3 gap-6 lg:gap-8 reveal-stagger">
                 <!-- Hair Care -->
                 <div class="reveal-child service-card bg-cream rounded-2xl p-8 border border-border-light hover:border-rose-gold-light transition-colors duration-300 group">
                     <div class="w-14 h-14 rounded-2xl bg-rose-gold-pale/60 flex items-center justify-center mb-6 group-hover:bg-rose-gold/10 transition-colors duration-300">
-                        <span class="iconify text-rose-gold text-3xl" data-icon="mdi:content-cut"></span>
+                        <svg class="icon text-rose-gold text-3xl" aria-hidden="true"><use href="/assets/icons.svg#content-cut"/></svg>
                     </div>
                     <h3 class="font-display text-xl font-semibold text-charcoal mb-3">Hair Care</h3>
                     <p class="text-text-body text-sm leading-relaxed mb-6">Trendy haircuts, global coloring, hair spa, keratin treatments, and professional smoothing services.</p>
                     <ul class="space-y-2.5 mb-8">
-                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Trendy Haircuts & Styling</li>
-                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Global Coloring & Highlights</li>
-                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Keratin & Smoothing</li>
-                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Deep Hair Spa Treatments</li>
+                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Trendy Haircuts & Styling</li>
+                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Global Coloring & Highlights</li>
+                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Keratin & Smoothing</li>
+                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Deep Hair Spa Treatments</li>
                     </ul>
                     <a href="/keratin-treatment-ghaziabad/" class="inline-block -mt-4 mb-6 text-sm font-medium text-rose-gold underline underline-offset-2">Keratin &amp; hair spa in Ghaziabad →</a>
                     <div class="flex items-center justify-between pt-6 border-t border-border-light">
@@ -257,8 +239,8 @@
                             <p class="text-xs text-text-muted mb-0.5">Starting from</p>
                             <p class="font-display text-2xl font-semibold text-rose-gold">₹299</p>
                         </div>
-                        <a href="https://wa.me/917703997425?text=Hi!%20I'm%20interested%20in%20Hair%20Care%20services." target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border-2 border-border-soft hover:border-rose-gold hover:bg-rose-gold hover:text-white flex items-center justify-center transition-all duration-300 text-charcoal">
-                            <span class="iconify text-lg" data-icon="mdi:arrow-right"></span>
+                        <a href="https://wa.me/917703997425?text=Hi!%20I'm%20interested%20in%20Hair%20Care%20services." aria-label="Ask about Hair Care services on WhatsApp (opens in a new tab)" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border-2 border-border-soft hover:border-rose-gold hover:bg-rose-gold hover:text-white flex items-center justify-center transition-all duration-300 text-charcoal">
+                            <svg class="icon text-lg" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg>
                         </a>
                     </div>
                 </div>
@@ -269,27 +251,27 @@
                     <div class="absolute bottom-0 left-0 w-24 h-24 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2"></div>
                     <div class="relative z-10">
                         <div class="w-14 h-14 rounded-2xl bg-white/15 flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors duration-300">
-                            <span class="iconify text-white text-3xl" data-icon="mdi:brush"></span>
+                            <svg class="icon text-white text-3xl" aria-hidden="true"><use href="/assets/icons.svg#brush"/></svg>
                         </div>
-                        <div class="inline-flex items-center gap-1.5 bg-white/15 rounded-full px-3 py-1 text-xs font-medium mb-4">
-                            <span class="iconify text-sm" data-icon="mdi:star"></span> Most Popular
+                        <div class="inline-flex items-center gap-1.5 bg-black/25 rounded-full px-3 py-1 text-xs font-medium mb-4">
+                            <svg class="icon text-sm" aria-hidden="true"><use href="/assets/icons.svg#star"/></svg> Featured
                         </div>
                         <h3 class="font-display text-xl font-semibold mb-3">Makeup & Styling</h3>
-                        <p class="text-white/80 text-sm leading-relaxed mb-6">HD bridal makeup, party looks, engagement styling, and festive transformations that make you shine.</p>
+                        <p class="text-white text-sm leading-relaxed mb-6">HD bridal makeup, party looks, engagement styling, and festive transformations that make you shine.</p>
                         <ul class="space-y-2.5 mb-8">
-                            <li class="flex items-center gap-2.5 text-sm text-white/85"><span class="iconify text-rose-gold-light text-base flex-shrink-0" data-icon="mdi:check-circle"></span> HD Bridal Makeup</li>
-                            <li class="flex items-center gap-2.5 text-sm text-white/85"><span class="iconify text-rose-gold-light text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Party & Event Makeup</li>
-                            <li class="flex items-center gap-2.5 text-sm text-white/85"><span class="iconify text-rose-gold-light text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Engagement Looks</li>
-                            <li class="flex items-center gap-2.5 text-sm text-white/85"><span class="iconify text-rose-gold-light text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Festive Styling</li>
+                            <li class="flex items-center gap-2.5 text-sm text-white"><svg class="icon text-rose-gold-light text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> HD Bridal Makeup</li>
+                            <li class="flex items-center gap-2.5 text-sm text-white"><svg class="icon text-rose-gold-light text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Party & Event Makeup</li>
+                            <li class="flex items-center gap-2.5 text-sm text-white"><svg class="icon text-rose-gold-light text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Engagement Looks</li>
+                            <li class="flex items-center gap-2.5 text-sm text-white"><svg class="icon text-rose-gold-light text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Festive Styling</li>
                         </ul>
                         <a href="/bridal-makeup-ghaziabad/" class="inline-block -mt-4 mb-6 text-sm font-medium text-white underline underline-offset-2">Bridal makeup in Ghaziabad →</a>
                         <div class="flex items-center justify-between pt-6 border-t border-white/15">
                             <div>
-                                <p class="text-xs text-white/60 mb-0.5">Starting from</p>
+                                <p class="text-xs text-white/90 mb-0.5">Starting from</p>
                                 <p class="font-display text-2xl font-semibold">₹1,499</p>
                             </div>
-                            <a href="https://wa.me/917703997425?text=Hi!%20I'm%20interested%20in%20Makeup%20%26%20Styling%20services." target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border-2 border-white/30 hover:border-white hover:bg-white hover:text-rose-gold flex items-center justify-center transition-all duration-300">
-                                <span class="iconify text-lg" data-icon="mdi:arrow-right"></span>
+                            <a href="https://wa.me/917703997425?text=Hi!%20I'm%20interested%20in%20Makeup%20%26%20Styling%20services." aria-label="Ask about Makeup and Styling services on WhatsApp (opens in a new tab)" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border-2 border-white/30 hover:border-white hover:bg-white hover:text-rose-gold flex items-center justify-center transition-all duration-300">
+                                <svg class="icon text-lg" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg>
                             </a>
                         </div>
                     </div>
@@ -298,15 +280,15 @@
                 <!-- Skin & Beauty -->
                 <div class="reveal-child service-card bg-cream rounded-2xl p-8 border border-border-light hover:border-rose-gold-light transition-colors duration-300 group">
                     <div class="w-14 h-14 rounded-2xl bg-rose-gold-pale/60 flex items-center justify-center mb-6 group-hover:bg-rose-gold/10 transition-colors duration-300">
-                        <span class="iconify text-rose-gold text-3xl" data-icon="mdi:sparkles"></span>
+                        <svg class="icon text-rose-gold text-3xl" aria-hidden="true"><use href="/assets/icons.svg#sparkles"/></svg>
                     </div>
                     <h3 class="font-display text-xl font-semibold text-charcoal mb-3">Skin & Beauty</h3>
                     <p class="text-text-body text-sm leading-relaxed mb-6">Hydrating facials, cleanups, waxing, threading, manicures, pedicures, and complete skin rejuvenation.</p>
                     <ul class="space-y-2.5 mb-8">
-                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Hydrating Facials</li>
-                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Cleanup & Threading</li>
-                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Waxing Services</li>
-                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Manicure & Pedicure</li>
+                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Hydrating Facials</li>
+                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Cleanup & Threading</li>
+                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Waxing Services</li>
+                        <li class="flex items-center gap-2.5 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Manicure & Pedicure</li>
                     </ul>
                     <a href="/facial-ghaziabad/" class="inline-block -mt-4 mb-6 text-sm font-medium text-rose-gold underline underline-offset-2">Facials in Ghaziabad →</a>
                     <div class="flex items-center justify-between pt-6 border-t border-border-light">
@@ -314,8 +296,8 @@
                             <p class="text-xs text-text-muted mb-0.5">Starting from</p>
                             <p class="font-display text-2xl font-semibold text-rose-gold">₹599</p>
                         </div>
-                        <a href="https://wa.me/917703997425?text=Hi!%20I'm%20interested%20in%20Skin%20%26%20Beauty%20services." target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border-2 border-border-soft hover:border-rose-gold hover:bg-rose-gold hover:text-white flex items-center justify-center transition-all duration-300 text-charcoal">
-                            <span class="iconify text-lg" data-icon="mdi:arrow-right"></span>
+                        <a href="https://wa.me/917703997425?text=Hi!%20I'm%20interested%20in%20Skin%20%26%20Beauty%20services." aria-label="Ask about Skin and Beauty services on WhatsApp (opens in a new tab)" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border-2 border-border-soft hover:border-rose-gold hover:bg-rose-gold hover:text-white flex items-center justify-center transition-all duration-300 text-charcoal">
+                            <svg class="icon text-lg" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg>
                         </a>
                     </div>
                 </div>
@@ -337,164 +319,116 @@
 
                 <!-- 1. STARTER GLOW -->
                 <div class="reveal-child package-card bg-white rounded-2xl overflow-hidden border border-border-light group">
-                    <div class="relative h-52 overflow-hidden">
-                        <img src="/images/starter-glow-package.webp" alt="Starter Glow package at The Blossom Studios, Ghaziabad" width="800" height="1131" loading="lazy" decoding="async" class="pkg-img w-full h-full object-cover transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between">
-                            <h3 class="font-display text-lg font-semibold text-white drop-shadow-lg">STARTER GLOW</h3>
-                            <span class="font-display text-xl font-bold text-white drop-shadow-lg">₹599</span>
-                        </div>
-                    </div>
+                    <div class="px-5 pt-14 pb-5 bg-gradient-to-br from-rose-gold to-rose-gold-dark flex items-end justify-between gap-3"><h3 class="font-display text-lg font-semibold text-white">STARTER GLOW</h3><p class="font-display text-xl font-bold text-white"><span class="sr-only">Price: </span>₹599</p></div>
                     <div class="p-5">
                         <ul class="space-y-2 mb-5">
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Cleanup</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Bleach</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Threading</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Upper Lip</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Cleanup</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Bleach</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Threading</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Upper Lip</li>
                         </ul>
-                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20STARTER%20GLOW%20package%20(₹599)." target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-rose-gold/10 hover:bg-rose-gold text-rose-gold hover:text-white text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
+                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20STARTER%20GLOW%20package%20(₹599)." aria-label="Book Now: Starter Glow package on WhatsApp (opens in a new tab)" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-rose-gold/10 hover:bg-rose-gold text-rose-gold hover:text-white text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
                     </div>
                 </div>
 
                 <!-- 2. CLASSIC CARE -->
                 <div class="reveal-child package-card bg-white rounded-2xl overflow-hidden border border-border-light group">
-                    <div class="relative h-52 overflow-hidden">
-                        <img src="/images/classic-care-package.webp" alt="Classic Care package at The Blossom Studios, Ghaziabad" width="800" height="1131" loading="lazy" decoding="async" class="pkg-img w-full h-full object-cover transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between">
-                            <h3 class="font-display text-lg font-semibold text-white drop-shadow-lg">CLASSIC CARE</h3>
-                            <span class="font-display text-xl font-bold text-white drop-shadow-lg">₹799</span>
-                        </div>
-                    </div>
+                    <div class="px-5 pt-14 pb-5 bg-gradient-to-br from-rose-gold to-rose-gold-dark flex items-end justify-between gap-3"><h3 class="font-display text-lg font-semibold text-white">CLASSIC CARE</h3><p class="font-display text-xl font-bold text-white"><span class="sr-only">Price: </span>₹799</p></div>
                     <div class="p-5">
                         <ul class="space-y-2 mb-5">
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Facial</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Gold Bleach</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Full Arms Wax</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Threading</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Upper Lip</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Facial</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Gold Bleach</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Full Arms Wax</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Threading</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Upper Lip</li>
                         </ul>
-                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20CLASSIC%20CARE%20package%20(₹799)." target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-rose-gold/10 hover:bg-rose-gold text-rose-gold hover:text-white text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
+                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20CLASSIC%20CARE%20package%20(₹799)." aria-label="Book Now: Classic Care package on WhatsApp (opens in a new tab)" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-rose-gold/10 hover:bg-rose-gold text-rose-gold hover:text-white text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
                     </div>
                 </div>
 
                 <!-- 3. RADIANCE RITUAL -->
                 <div class="reveal-child package-card bg-white rounded-2xl overflow-hidden border-2 border-rose-gold group relative">
-                    <div class="absolute top-3 right-3 z-10 bg-rose-gold text-white text-[10px] font-semibold px-3 py-1 rounded-full pkg-badge uppercase">Best Value</div>
-                    <div class="relative h-52 overflow-hidden">
-                        <img src="/images/radiance-ritual-package.webp" alt="Radiance Ritual package at The Blossom Studios, Ghaziabad" width="800" height="1131" loading="lazy" decoding="async" class="pkg-img w-full h-full object-cover transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between">
-                            <h3 class="font-display text-lg font-semibold text-white drop-shadow-lg">RADIANCE RITUAL</h3>
-                            <span class="font-display text-xl font-bold text-white drop-shadow-lg">₹999</span>
-                        </div>
-                    </div>
+                    <div class="absolute top-3 right-3 z-10 bg-rose-gold text-white text-[10px] font-semibold px-3 py-1 rounded-full pkg-badge uppercase">Value</div>
+                    <div class="px-5 pt-14 pb-5 bg-gradient-to-br from-rose-gold to-rose-gold-dark flex items-end justify-between gap-3"><h3 class="font-display text-lg font-semibold text-white">RADIANCE RITUAL</h3><p class="font-display text-xl font-bold text-white"><span class="sr-only">Price: </span>₹999</p></div>
                     <div class="p-5">
                         <ul class="space-y-2 mb-5">
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Papaya Facial</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Oxy Bleach</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Half Legs Wax</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Full Arms Wax</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Threading</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Upper Lip</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Papaya Facial</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Oxy Bleach</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Half Legs Wax</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Full Arms Wax</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Threading</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Upper Lip</li>
                         </ul>
-                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20RADIANCE%20RITUAL%20package%20(₹999)." target="_blank" rel="noopener noreferrer" class="block w-full text-center btn-primary bg-rose-gold hover:bg-rose-gold-dark text-white text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
+                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20RADIANCE%20RITUAL%20package%20(₹999)." aria-label="Book Now: Radiance Ritual package on WhatsApp (opens in a new tab)" target="_blank" rel="noopener noreferrer" class="block w-full text-center btn-primary bg-rose-gold hover:bg-rose-gold-dark text-white text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
                     </div>
                 </div>
 
                 <!-- 4. LUXE ESCAPE -->
                 <div class="reveal-child package-card bg-white rounded-2xl overflow-hidden border border-border-light group">
-                    <div class="relative h-52 overflow-hidden">
-                        <img src="/images/luxe-escape-package.webp" alt="Luxe Escape package at The Blossom Studios, Ghaziabad" width="800" height="1131" loading="lazy" decoding="async" class="pkg-img w-full h-full object-cover transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between">
-                            <h3 class="font-display text-lg font-semibold text-white drop-shadow-lg">LUXE ESCAPE</h3>
-                            <span class="font-display text-xl font-bold text-white drop-shadow-lg">₹1,299</span>
-                        </div>
-                    </div>
+                    <div class="px-5 pt-14 pb-5 bg-gradient-to-br from-rose-gold to-rose-gold-dark flex items-end justify-between gap-3"><h3 class="font-display text-lg font-semibold text-white">LUXE ESCAPE</h3><p class="font-display text-xl font-bold text-white"><span class="sr-only">Price: </span>₹1,299</p></div>
                     <div class="p-5">
                         <ul class="space-y-2 mb-5">
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Lotus Facial Pearl</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Delux Mani-Pedi</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Full Arms Wax</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Half Legs Wax</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Threading</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Upper Lip</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Pearl Facial</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Delux Mani-Pedi</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Full Arms Wax</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Half Legs Wax</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Threading</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Upper Lip</li>
                         </ul>
-                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20LUXE%20ESCAPE%20package%20(₹1,299)." target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-rose-gold/10 hover:bg-rose-gold text-rose-gold hover:text-white text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
+                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20LUXE%20ESCAPE%20package%20(₹1,299)." aria-label="Book Now: Luxe Escape package on WhatsApp (opens in a new tab)" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-rose-gold/10 hover:bg-rose-gold text-rose-gold hover:text-white text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
                     </div>
                 </div>
 
                 <!-- 5. GLOW QUEEN -->
                 <div class="reveal-child package-card bg-white rounded-2xl overflow-hidden border-2 border-rose-gold group relative">
-                    <div class="absolute top-3 right-3 z-10 bg-charcoal text-white text-[10px] font-semibold px-3 py-1 rounded-full pkg-badge uppercase">Popular</div>
-                    <div class="relative h-52 overflow-hidden">
-                        <img src="/images/glow-queen-package.webp" alt="Glow Queen package at The Blossom Studios, Ghaziabad" width="800" height="1131" loading="lazy" decoding="async" class="pkg-img w-full h-full object-cover transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between">
-                            <h3 class="font-display text-lg font-semibold text-white drop-shadow-lg">GLOW QUEEN</h3>
-                            <span class="font-display text-xl font-bold text-white drop-shadow-lg">₹1,499</span>
-                        </div>
-                    </div>
+                    <div class="absolute top-3 right-3 z-10 bg-charcoal text-white text-[10px] font-semibold px-3 py-1 rounded-full pkg-badge uppercase">Package</div>
+                    <div class="px-5 pt-14 pb-5 bg-gradient-to-br from-rose-gold to-rose-gold-dark flex items-end justify-between gap-3"><h3 class="font-display text-lg font-semibold text-white">GLOW QUEEN</h3><p class="font-display text-xl font-bold text-white"><span class="sr-only">Price: </span>₹1,499</p></div>
                     <div class="p-5">
                         <ul class="space-y-2 mb-5">
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Oxy Facial</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Golden Bleach</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Full Arms Wax</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Half Legs Wax</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Threading</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Upper Lip</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Oxy Facial</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Golden Bleach</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Full Arms Wax</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Half Legs Wax</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Threading</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Upper Lip</li>
                         </ul>
-                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20GLOW%20QUEEN%20package%20(₹1,499)." target="_blank" rel="noopener noreferrer" class="block w-full text-center btn-primary bg-rose-gold hover:bg-rose-gold-dark text-white text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
+                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20GLOW%20QUEEN%20package%20(₹1,499)." aria-label="Book Now: Glow Queen package on WhatsApp (opens in a new tab)" target="_blank" rel="noopener noreferrer" class="block w-full text-center btn-primary bg-rose-gold hover:bg-rose-gold-dark text-white text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
                     </div>
                 </div>
 
                 <!-- 6. PARTY PRINCESS -->
                 <div class="reveal-child package-card bg-white rounded-2xl overflow-hidden border border-border-light group relative">
-                    <div class="absolute top-3 right-3 z-10 bg-pink-500 text-white text-[10px] font-semibold px-3 py-1 rounded-full pkg-badge uppercase">Party Special</div>
-                    <div class="relative h-52 overflow-hidden">
-                        <img src="/images/party-princess-package.webp" alt="Party Princess package at The Blossom Studios, Ghaziabad" width="800" height="1131" loading="lazy" decoding="async" class="pkg-img w-full h-full object-cover transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between">
-                            <h3 class="font-display text-lg font-semibold text-white drop-shadow-lg">PARTY PRINCESS</h3>
-                            <span class="font-display text-xl font-bold text-white drop-shadow-lg">₹1,499</span>
-                        </div>
-                    </div>
+                    <div class="absolute top-3 right-3 z-10 bg-rose-gold-dark text-white text-[10px] font-semibold px-3 py-1 rounded-full pkg-badge uppercase">Party Special</div>
+                    <div class="px-5 pt-14 pb-5 bg-gradient-to-br from-rose-gold to-rose-gold-dark flex items-end justify-between gap-3"><h3 class="font-display text-lg font-semibold text-white">PARTY PRINCESS</h3><p class="font-display text-xl font-bold text-white"><span class="sr-only">Price: </span>₹1,499</p></div>
                     <div class="p-5">
                         <ul class="space-y-2 mb-5">
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Saree Draping</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Party Makeup</li>
-                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><span class="iconify text-rose-gold text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Hairstyling</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Saree Draping</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Party Makeup</li>
+                            <li class="flex items-center gap-2 text-sm text-charcoal-light"><svg class="icon text-rose-gold text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Hairstyling</li>
                         </ul>
-                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20PARTY%20PRINCESS%20package%20(₹1,499)." target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-rose-gold/10 hover:bg-rose-gold text-rose-gold hover:text-white text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
+                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20PARTY%20PRINCESS%20package%20(₹1,499)." aria-label="Book Now: Party Princess package on WhatsApp (opens in a new tab)" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-rose-gold/10 hover:bg-rose-gold text-rose-gold hover:text-white text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
                     </div>
                 </div>
 
                 <!-- 7. DIAMOND GLOW -->
                 <div class="reveal-child package-card bg-charcoal rounded-2xl overflow-hidden border border-charcoal group relative sm:col-span-2 lg:col-span-1">
-                    <div class="absolute top-3 right-3 z-10 bg-gradient-to-r from-yellow-500 to-amber-400 text-charcoal text-[10px] font-bold px-3 py-1 rounded-full pkg-badge uppercase">✦ Premium</div>
-                    <div class="relative h-52 overflow-hidden">
-                        <img src="/images/diamond-glow-package.webp" alt="Diamond Glow package at The Blossom Studios, Ghaziabad" width="800" height="1131" loading="lazy" decoding="async" class="pkg-img w-full h-full object-cover transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/20 to-transparent"></div>
-                        <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between">
-                            <h3 class="font-display text-lg font-semibold text-white drop-shadow-lg">DIAMOND GLOW</h3>
-                            <span class="font-display text-xl font-bold text-amber-400 drop-shadow-lg">₹1,999</span>
-                        </div>
-                    </div>
+                    <div class="absolute top-3 right-3 z-10 bg-gradient-to-r from-yellow-500 to-amber-400 text-charcoal text-[10px] font-bold px-3 py-1 rounded-full pkg-badge uppercase">Premium</div>
+                    <div class="px-5 pt-14 pb-5 bg-gradient-to-br from-[#3a3a3a] to-[#1a1a1a] flex items-end justify-between gap-3"><h3 class="font-display text-lg font-semibold text-white">DIAMOND GLOW</h3><p class="font-display text-xl font-bold text-amber-400"><span class="sr-only">Price: </span>₹1,999</p></div>
                     <div class="p-5">
                         <ul class="space-y-2 mb-5">
-                            <li class="flex items-center gap-2 text-sm text-white/70"><span class="iconify text-amber-400 text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Lotus Diamond Facial</li>
-                            <li class="flex items-center gap-2 text-sm text-white/70"><span class="iconify text-amber-400 text-base flex-shrink-0" data-icon="mdi:check-circle"></span> VLCC Mani-Pedi</li>
-                            <li class="flex items-center gap-2 text-sm text-white/70"><span class="iconify text-amber-400 text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Full Arms Wax</li>
-                            <li class="flex items-center gap-2 text-sm text-white/70"><span class="iconify text-amber-400 text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Half Legs Wax</li>
-                            <li class="flex items-center gap-2 text-sm text-white/70"><span class="iconify text-amber-400 text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Threading</li>
-                            <li class="flex items-center gap-2 text-sm text-white/70"><span class="iconify text-amber-400 text-base flex-shrink-0" data-icon="mdi:check-circle"></span> Upper Lip</li>
+                            <li class="flex items-center gap-2 text-sm text-white/70"><svg class="icon text-amber-400 text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Diamond Facial</li>
+                            <li class="flex items-center gap-2 text-sm text-white/70"><svg class="icon text-amber-400 text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Mani-Pedi</li>
+                            <li class="flex items-center gap-2 text-sm text-white/70"><svg class="icon text-amber-400 text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Full Arms Wax</li>
+                            <li class="flex items-center gap-2 text-sm text-white/70"><svg class="icon text-amber-400 text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Half Legs Wax</li>
+                            <li class="flex items-center gap-2 text-sm text-white/70"><svg class="icon text-amber-400 text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Threading</li>
+                            <li class="flex items-center gap-2 text-sm text-white/70"><svg class="icon text-amber-400 text-base flex-shrink-0" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg> Upper Lip</li>
                         </ul>
-                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20DIAMOND%20GLOW%20package%20(₹1,999)." target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-gradient-to-r from-yellow-500 to-amber-400 hover:from-yellow-600 hover:to-amber-500 text-charcoal text-sm font-semibold py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
+                        <a href="https://wa.me/917703997425?text=Hi!%20I'd%20like%20to%20book%20the%20DIAMOND%20GLOW%20package%20(₹1,999)." aria-label="Book Now: Diamond Glow package on WhatsApp (opens in a new tab)" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-gradient-to-r from-yellow-500 to-amber-400 hover:from-yellow-600 hover:to-amber-500 text-charcoal text-sm font-semibold py-2.5 rounded-full transition-all duration-300 active:scale-95">Book Now</a>
                     </div>
                 </div>
 
             </div>
+            <p class="text-center text-sm text-text-body mt-10 max-w-2xl mx-auto">Prices are in Indian rupees (INR), are for the services listed and may change. Please confirm the final amount, including any taxes that apply, when you book. Results vary from person to person; tell us about allergies or sensitivities before your service. Cancellations and refunds: see our <a href="/refund-policy/" class="text-rose-gold-dark underline underline-offset-2">Cancellation &amp; Refund Policy</a>. By messaging us on WhatsApp you agree to our use of your number and message to manage your booking, as set out in our <a href="/privacy-policy/" class="text-rose-gold-dark underline underline-offset-2">Privacy Policy</a>.</p>
         </div>
     </section>
 
@@ -502,16 +436,16 @@
     <section id="signature" class="py-20 sm:py-28 bg-white">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14 reveal">
-                <p class="text-rose-gold font-medium text-sm tracking-widest uppercase mb-3">Most Booked in Ghaziabad</p>
+                <p class="text-rose-gold font-medium text-sm tracking-widest uppercase mb-3">Featured Services</p>
                 <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal tracking-tight mb-5">Bridal Makeup, Keratin &amp; Facials</h2>
                 <div class="decorative-line mx-auto mb-5"></div>
-                <p class="text-text-body leading-relaxed">The three services our Nehru Nagar clients ask about most, done with premium international products and strict hygiene.</p>
+                <p class="text-text-body leading-relaxed">Three services people in Nehru Nagar and Ghaziabad often ask about. Message us for a quote or to book.</p>
             </div>
             <div class="grid md:grid-cols-3 gap-8 reveal-stagger">
                 <article class="reveal-child">
                     <h3 class="font-display text-2xl font-semibold text-charcoal mb-3">Bridal Makeup in Ghaziabad</h3>
                     <p class="text-text-body text-sm leading-relaxed mb-3">Our HD bridal makeup is built to look flawless in person, under wedding lights and in close-up photos. We plan your look around your outfit, jewellery and skin type, and also do engagement, reception, mehendi and sangeet looks, saree draping and bridal hairstyling.</p>
-                    <p class="text-text-body text-sm leading-relaxed mb-4">Wedding-season dates fill up early, so message us as soon as your dates are fixed.</p>
+                    <p class="text-text-body text-sm leading-relaxed mb-4">Wedding-season dates can fill up, so message us as soon as your dates are fixed.</p>
                     <a href="/bridal-makeup-ghaziabad/" class="text-sm font-medium text-rose-gold underline underline-offset-2">Read more about bridal makeup →</a>
                 </article>
                 <article class="reveal-child">
@@ -522,12 +456,12 @@
                 </article>
                 <article class="reveal-child">
                     <h3 class="font-display text-2xl font-semibold text-charcoal mb-3">Facials for Every Skin Type</h3>
-                    <p class="text-text-body text-sm leading-relaxed mb-3">From quick cleanups to hydrating, papaya, oxy, Lotus pearl and diamond facials and the Korean glass-skin facial, we pick the facial for your skin type and the occasion. Facials are also part of our value packages, starting at ₹799 with bleach, waxing and threading.</p>
+                    <p class="text-text-body text-sm leading-relaxed mb-3">From quick cleanups to hydrating, papaya, oxy, pearl and diamond facials and the Korean glass-skin facial, we pick the facial for your skin type and the occasion. Facials are also part of our value packages, starting at ₹799 with bleach, waxing and threading.</p>
                     <p class="text-text-body text-sm leading-relaxed mb-4">Skin &amp; beauty services start from ₹599.</p>
                     <a href="/facial-ghaziabad/" class="text-sm font-medium text-rose-gold underline underline-offset-2">Read more about facials →</a>
                 </article>
             </div>
-            <p class="text-center mt-14 reveal"><a href="/faq/" class="inline-flex items-center gap-2 border-2 border-border-soft hover:border-rose-gold text-charcoal hover:text-rose-gold font-medium px-7 py-3 rounded-full transition-all duration-300">Questions? Read our FAQ <span class="iconify" data-icon="mdi:arrow-right"></span></a></p>
+            <p class="text-center mt-14 reveal"><a href="/faq/" class="inline-flex items-center gap-2 border-2 border-border-soft hover:border-rose-gold text-charcoal hover:text-rose-gold font-medium px-7 py-3 rounded-full transition-all duration-300">Questions? Read our FAQ <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a></p>
         </div>
     </section>
 
@@ -547,10 +481,6 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="absolute -bottom-6 -right-4 sm:-right-8 bg-rose-gold text-white rounded-2xl shadow-xl p-6 text-center">
-                            <p class="font-display text-4xl font-bold">5+</p>
-                            <p class="text-sm text-white/80 mt-1">Years of<br>Excellence</p>
-                        </div>
                     </div>
                 </div>
                 <div class="reveal" style="transition-delay: 0.15s;">
@@ -558,32 +488,32 @@
                     <h2 class="font-display text-3xl sm:text-4xl font-medium text-charcoal tracking-tight mb-6">Where Beauty Meets Elegance</h2>
                     <div class="decorative-line mb-6"></div>
                     <p class="text-text-body leading-relaxed mb-4">
-                        Welcome to The Blossom Studios — your neighborhood's finest beauty destination in the heart of Ghaziabad. We believe that every person deserves to feel beautiful, confident, and celebrated.
+                        Welcome to The Blossom Studios, a beauty salon in Nehru Nagar, Ghaziabad. We believe that every person deserves to feel comfortable, confident and well looked after.
                     </p>
                     <p class="text-text-body leading-relaxed mb-10">
-                        Our team of certified beauty artists combines professional expertise with a warm, personalized approach. From the moment you step in, you'll experience a sanctuary designed around your comfort — where premium products meet strict hygiene standards, and every treatment is tailored uniquely to you.
+                        We offer hair, makeup and skin &amp; beauty services under one roof. Before we start, we ask about your skin, hair and preferences, so that we can suggest what suits you and tell you what to expect. Tell us about any allergies or sensitivities when you book.
                     </p>
                     <div class="grid sm:grid-cols-3 gap-6">
                         <div class="text-center sm:text-left">
                             <div class="w-12 h-12 rounded-xl bg-rose-gold-pale/60 flex items-center justify-center mx-auto sm:mx-0 mb-3">
-                                <span class="iconify text-rose-gold text-2xl" data-icon="mdi:certificate-outline"></span>
+                                <svg class="icon text-rose-gold text-2xl" aria-hidden="true"><use href="/assets/icons.svg#content-cut"/></svg>
                             </div>
-                            <h4 class="font-display font-semibold text-charcoal text-sm mb-1">Certified Artists</h4>
-                            <p class="text-xs text-text-muted leading-relaxed">Professionally trained & experienced team</p>
+                            <h3 class="font-display font-semibold text-charcoal text-sm mb-1">Hair Care</h3>
+                            <p class="text-xs text-text-muted leading-relaxed">Cuts, styling, colour, keratin and hair spa</p>
                         </div>
                         <div class="text-center sm:text-left">
                             <div class="w-12 h-12 rounded-xl bg-rose-gold-pale/60 flex items-center justify-center mx-auto sm:mx-0 mb-3">
-                                <span class="iconify text-rose-gold text-2xl" data-icon="mdi:leaf"></span>
+                                <svg class="icon text-rose-gold text-2xl" aria-hidden="true"><use href="/assets/icons.svg#brush"/></svg>
                             </div>
-                            <h4 class="font-display font-semibold text-charcoal text-sm mb-1">Top-Tier Products</h4>
-                            <p class="text-xs text-text-muted leading-relaxed">Only premium, branded products used</p>
+                            <h3 class="font-display font-semibold text-charcoal text-sm mb-1">Makeup &amp; Styling</h3>
+                            <p class="text-xs text-text-muted leading-relaxed">Bridal, party and festive looks, hairstyling and saree draping</p>
                         </div>
                         <div class="text-center sm:text-left">
                             <div class="w-12 h-12 rounded-xl bg-rose-gold-pale/60 flex items-center justify-center mx-auto sm:mx-0 mb-3">
-                                <span class="iconify text-rose-gold text-2xl" data-icon="mdi:shield-check-outline"></span>
+                                <svg class="icon text-rose-gold text-2xl" aria-hidden="true"><use href="/assets/icons.svg#sparkles"/></svg>
                             </div>
-                            <h4 class="font-display font-semibold text-charcoal text-sm mb-1">Strict Hygiene</h4>
-                            <p class="text-xs text-text-muted leading-relaxed">Sanitized tools & clean environment</p>
+                            <h3 class="font-display font-semibold text-charcoal text-sm mb-1">Skin &amp; Beauty</h3>
+                            <p class="text-xs text-text-muted leading-relaxed">Facials, cleanups, waxing, threading, mani-pedi</p>
                         </div>
                     </div>
                 </div>
@@ -598,50 +528,50 @@
                 <p class="text-rose-gold font-medium text-sm tracking-widest uppercase mb-3">Take a Look Inside</p>
                 <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-medium text-charcoal tracking-tight mb-5">Our Salon in Nehru Nagar</h2>
                 <div class="decorative-line mx-auto mb-5"></div>
-                <p class="text-text-body leading-relaxed">Real photos of our studio: styling stations, private treatment cabins and the professional products we use.</p>
+                <p class="text-text-body leading-relaxed">Real photos of our studio: styling stations, private treatment cabins and products on display.</p>
             </div>
             <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 reveal-stagger">
                 <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/styling-stations-gold-ceiling.webp" data-caption="Styling stations under our gold mirror ceiling">
                     <img src="/images/salon/styling-stations-gold-ceiling.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Styling stations under our gold mirror ceiling at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Styling stations under our gold mirror ceiling</span>
+                    <span aria-hidden="true" class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Styling stations under our gold mirror ceiling</span>
                 </button>
                 <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/hair-colour-station.webp" data-caption="Hair colour station with shade chart">
                     <img src="/images/salon/hair-colour-station.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Hair colour station with shade chart at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Hair colour station with shade chart</span>
+                    <span aria-hidden="true" class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Hair colour station with shade chart</span>
                 </button>
                 <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/makeup-mirror-station.webp" data-caption="Makeup station with lit mirrors">
                     <img src="/images/salon/makeup-mirror-station.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Makeup station with lit mirrors at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Makeup station with lit mirrors</span>
+                    <span aria-hidden="true" class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Makeup station with lit mirrors</span>
                 </button>
                 <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/reception-and-waiting-area.webp" data-caption="Reception and waiting area">
                     <img src="/images/salon/reception-and-waiting-area.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Reception and waiting area at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Reception and waiting area</span>
+                    <span aria-hidden="true" class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Reception and waiting area</span>
                 </button>
                 <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/private-treatment-cabins.webp" data-caption="Private cabins for facials and waxing">
                     <img src="/images/salon/private-treatment-cabins.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Private cabins for facials and waxing at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Private cabins for facials and waxing</span>
+                    <span aria-hidden="true" class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Private cabins for facials and waxing</span>
                 </button>
                 <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/facial-treatment-bed.webp" data-caption="Facial and skin treatment bed">
                     <img src="/images/salon/facial-treatment-bed.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Facial and skin treatment bed at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Facial and skin treatment bed</span>
+                    <span aria-hidden="true" class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Facial and skin treatment bed</span>
                 </button>
                 <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/pro-liss-keratin-products.webp" data-caption="Professional keratin and hair care products">
                     <img src="/images/salon/pro-liss-keratin-products.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Professional keratin and hair care products at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Professional keratin and hair care products</span>
+                    <span aria-hidden="true" class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Professional keratin and hair care products</span>
                 </button>
-                <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/towels-and-hair-products.webp" data-caption="Fresh towels and professional products">
-                    <img src="/images/salon/towels-and-hair-products.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Fresh towels and professional products at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-                    <span class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Fresh towels and professional products</span>
+                <button type="button" class="gal-item reveal-child group relative overflow-hidden rounded-2xl aspect-[3/4] bg-blush" data-full="/images/salon/towels-and-hair-products.webp" data-caption="Towels and hair products">
+                    <img src="/images/salon/towels-and-hair-products.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Towels and hair products at The Blossom Studios, Ghaziabad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <span aria-hidden="true" class="absolute inset-x-0 bottom-0 p-3 text-left text-xs sm:text-sm text-white bg-gradient-to-t from-black/70 to-transparent">Towels and hair products</span>
                 </button>
             </div>
         </div>
     </section>
 
-    <dialog id="galDialog" class="backdrop:bg-black/80 bg-transparent p-0 max-w-[92vw] max-h-[92vh]">
+    <dialog id="galDialog" aria-label="Photo viewer" class="backdrop:bg-black/80 bg-transparent p-0 max-w-[92vw] max-h-[92vh]">
         <figure class="relative">
             <img id="galImg" alt="" class="max-h-[85vh] max-w-[92vw] rounded-xl object-contain">
             <figcaption id="galCap" class="text-white text-sm text-center mt-3"></figcaption>
-            <button type="button" id="galClose" class="absolute top-2 right-2 w-10 h-10 rounded-full bg-black/60 text-white text-xl" aria-label="Close photo">✕</button>
+            <button type="button" id="galClose" class="absolute top-2 right-2 w-11 h-11 rounded-full bg-black/70 text-white text-xl" aria-label="Close photo"><span aria-hidden="true">✕</span></button>
         </figure>
     </dialog>
 
@@ -663,7 +593,7 @@
                     <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 sm:p-8 border border-white/10">
                         <div class="flex items-center gap-3 mb-5">
                             <div class="w-10 h-10 rounded-xl bg-rose-gold/20 flex items-center justify-center">
-                                <span class="iconify text-rose-gold-light text-xl" data-icon="mdi:clock-outline"></span>
+                                <svg class="icon text-rose-gold-light text-xl" aria-hidden="true"><use href="/assets/icons.svg#clock-outline"/></svg>
                             </div>
                             <h3 class="font-display text-lg font-semibold">Business Hours</h3>
                         </div>
@@ -674,7 +604,7 @@
                             </div>
                             <div class="flex items-center justify-between py-2">
                                 <span class="text-white/70 text-sm">Thursday</span>
-                                <span class="text-red-400 font-medium text-sm flex items-center gap-2">
+                                <span class="text-red-300 font-medium text-sm flex items-center gap-2">
                                     <span class="status-dot closed"></span> Closed
                                 </span>
                             </div>
@@ -685,7 +615,7 @@
                     <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 sm:p-8 border border-white/10">
                         <div class="flex items-center gap-3 mb-4">
                             <div class="w-10 h-10 rounded-xl bg-rose-gold/20 flex items-center justify-center">
-                                <span class="iconify text-rose-gold-light text-xl" data-icon="mdi:map-marker"></span>
+                                <svg class="icon text-rose-gold-light text-xl" aria-hidden="true"><use href="/assets/icons.svg#map-marker"/></svg>
                             </div>
                             <h3 class="font-display text-lg font-semibold">Our Address</h3>
                         </div>
@@ -693,15 +623,15 @@
                             168 2nd, Opposite Balaji Apartments, B Block, Pocket A, Nehru Nagar II, Nehru Nagar, Ghaziabad, Uttar Pradesh 201016
                         </p>
                         <a href="https://www.google.com/maps?q=The+Blossom+Studios,+168+2nd,+opposite+of+Balaji+Apartments,+B+Block,+Pocket+A,+Nehru+Nagar+II,+Nehru+Nagar,+Ghaziabad,+Uttar+Pradesh+201016&ftid=0x390cf19b91edec17:0xfe1c084047d3e045&entry=gps" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 text-white text-sm font-medium px-5 py-2.5 rounded-full transition-all duration-300 active:scale-95">
-                            <span class="iconify text-lg" data-icon="mdi:directions"></span>
+                            <svg class="icon text-lg" aria-hidden="true"><use href="/assets/icons.svg#directions"/></svg>
                             Get Directions on Google Maps
-                        </a>
+                        <span class="sr-only"> (opens in a new tab)</span></a>
                     </div>
 
                     <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 sm:p-8 border border-white/10">
                         <div class="flex items-center gap-3 mb-4">
                             <div class="w-10 h-10 rounded-xl bg-rose-gold/20 flex items-center justify-center">
-                                <span class="iconify text-rose-gold-light text-xl" data-icon="mdi:phone"></span>
+                                <svg class="icon text-rose-gold-light text-xl" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg>
                             </div>
                             <h3 class="font-display text-lg font-semibold">Phone &amp; WhatsApp</h3>
                         </div>
@@ -710,18 +640,22 @@
                     </div>
 
                     <div class="grid grid-cols-2 gap-4">
-                        <a href="tel:+917703997425" class="flex items-center justify-center gap-2.5 bg-green-600 hover:bg-green-700 text-white font-medium py-4 rounded-2xl transition-all duration-300 active:scale-95">
-                            <span class="iconify text-xl" data-icon="mdi:phone"></span> Call Us
+                        <a href="tel:+917703997425" class="flex items-center justify-center gap-2.5 bg-green-800 hover:bg-green-900 text-white font-medium py-4 rounded-2xl transition-all duration-300 active:scale-95">
+                            <svg class="icon text-xl" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg> Call Us
                         </a>
-                        <a href="https://wa.me/917703997425?text=Hi%20The%20Blossom%20Studios!%20I'd%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1fb855] text-white font-medium py-4 rounded-2xl transition-all duration-300 active:scale-95">
-                            <span class="iconify text-xl" data-icon="mdi:whatsapp"></span> Chat on WhatsApp
+                        <a href="https://wa.me/917703997425?text=Hi%20The%20Blossom%20Studios!%20I'd%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2.5 bg-[#0F7B3F] hover:bg-[#0B6232] text-white font-medium py-4 rounded-2xl transition-all duration-300 active:scale-95">
+                            <svg class="icon text-xl" aria-hidden="true"><use href="/assets/icons.svg#whatsapp"/></svg> Chat on WhatsApp<span class="sr-only"> (opens in a new tab)</span>
                         </a>
                     </div>
+                    <p class="text-xs text-white/70">By calling or messaging us you agree that we may use your number and message to reply and manage your booking, as described in our <a href="/privacy-policy/" class="underline underline-offset-2 text-white">Privacy Policy</a>. WhatsApp is run by Meta and has its own terms.</p>
                 </div>
 
                 <div class="reveal" style="transition-delay: 0.15s;">
-                    <div class="map-container shadow-2xl border border-white/10">
-                        <iframe src="https://www.google.com/maps?q=The+Blossom+Studios,+168+2nd,+opposite+of+Balaji+Apartments,+B+Block,+Pocket+A,+Nehru+Nagar+II,+Nehru+Nagar,+Ghaziabad,+Uttar+Pradesh+201016&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="The Blossom Studios Location Map"></iframe>
+                    <div id="mapBox" class="map-container shadow-2xl border border-white/10 bg-white/5 flex flex-col items-center justify-center text-center p-8 gap-4" data-src="https://www.google.com/maps?q=The+Blossom+Studios,+168+2nd,+opposite+of+Balaji+Apartments,+B+Block,+Pocket+A,+Nehru+Nagar+II,+Nehru+Nagar,+Ghaziabad,+Uttar+Pradesh+201016&amp;output=embed">
+                        <svg class="icon text-5xl text-rose-gold-light" aria-hidden="true"><use href="/assets/icons.svg#map-marker"/></svg>
+                        <p class="font-display text-xl">Find us in Nehru Nagar, Ghaziabad</p>
+                        <p class="text-white/80 text-sm max-w-sm">The map is provided by Google. It loads only if you choose, and Google may then set cookies and collect data (see our <a href="/cookie-policy/" class="underline underline-offset-2 text-white">Cookie Policy</a>).</p>
+                        <button type="button" id="loadMap" class="bg-white text-charcoal font-medium px-7 py-3 rounded-full hover:bg-rose-gold-pale">Load interactive map</button>
                     </div>
                 </div>
             </div>
@@ -729,77 +663,70 @@
     </section>
 
     <!-- ===== FOOTER ===== -->
-    <footer class="bg-[#1a1a1a] text-white/60 pt-14 pb-10">
+    </main>
+
+    <footer class="bg-[#1a1a1a] text-white/70 pt-14 pb-10">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
-            <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
                 <div>
                     <a href="/" class="flex items-center gap-3 mb-4">
-                        <img src="/images/logo.webp" width="154" height="155" alt="The Blossom Studios logo" loading="lazy" class="h-10 w-10 object-cover rounded-full">
+                        <img src="/images/logo.webp" width="154" height="155" alt="" loading="lazy" class="h-10 w-10 object-cover rounded-full">
                         <span class="font-display text-lg text-white">The Blossom Studios</span>
                     </a>
-                    <p class="text-sm leading-relaxed">Luxury beauty salon in Nehru Nagar, Ghaziabad for bridal makeup, hair, skin and beauty care.</p>
+                    <p class="text-sm leading-relaxed">Beauty salon in Nehru Nagar, Ghaziabad for bridal makeup, hair, skin and beauty care.</p>
                 </div>
                 <div>
                     <h2 class="font-display text-white text-base mb-4">Visit Us</h2>
                     <address class="not-italic text-sm leading-relaxed">168 2nd, Opposite Balaji Apartments, B Block, Pocket A, Nehru Nagar II, Nehru Nagar, Ghaziabad, Uttar Pradesh 201016</address>
-                    <p class="text-sm mt-3">Phone / WhatsApp: <a href="tel:+917703997425" class="text-white hover:text-rose-gold-light font-medium">+91 77039 97425</a></p>
+                    <p class="text-sm mt-3">Phone / WhatsApp: <a href="tel:+917703997425" class="text-white underline underline-offset-2 font-medium">+91 77039 97425</a></p>
                 </div>
                 <div>
                     <h2 class="font-display text-white text-base mb-4">Opening Hours</h2>
                     <p class="text-sm">Friday – Wednesday: 10:30 AM – 7:00 PM</p>
                     <p class="text-sm">Thursday: Closed</p>
-                    <a href="https://www.google.com/maps?q=The+Blossom+Studios,+168+2nd,+opposite+of+Balaji+Apartments,+B+Block,+Pocket+A,+Nehru+Nagar+II,+Nehru+Nagar,+Ghaziabad,+Uttar+Pradesh+201016&ftid=0x390cf19b91edec17:0xfe1c084047d3e045&entry=gps" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm text-white hover:text-rose-gold-light mt-3"><span class="iconify" data-icon="mdi:directions"></span> Get directions</a>
+                    <a href="https://www.google.com/maps?q=The+Blossom+Studios,+168+2nd,+opposite+of+Balaji+Apartments,+B+Block,+Pocket+A,+Nehru+Nagar+II,+Nehru+Nagar,+Ghaziabad,+Uttar+Pradesh+201016&ftid=0x390cf19b91edec17:0xfe1c084047d3e045&entry=gps" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm text-white underline underline-offset-2 mt-3"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#directions"/></svg> Get directions<span class="sr-only"> (opens Google Maps in a new tab)</span></a>
                 </div>
                 <div>
                     <h2 class="font-display text-white text-base mb-4">Explore</h2>
                     <ul class="space-y-2 text-sm">
-                        <li><a href="/bridal-makeup-ghaziabad/" class="hover:text-rose-gold-light">Bridal Makeup in Ghaziabad</a></li>
-                        <li><a href="/keratin-treatment-ghaziabad/" class="hover:text-rose-gold-light">Keratin Treatment in Ghaziabad</a></li>
-                        <li><a href="/facial-ghaziabad/" class="hover:text-rose-gold-light">Facials in Ghaziabad</a></li>
-                        <li><a href="/#packages" class="hover:text-rose-gold-light">Packages &amp; Prices</a></li>
-                        <li><a href="/faq/" class="hover:text-rose-gold-light">FAQ</a></li>
+                        <li><a href="/bridal-makeup-ghaziabad/" class="hover:text-white underline underline-offset-2">Bridal Makeup in Ghaziabad</a></li>
+                        <li><a href="/keratin-treatment-ghaziabad/" class="hover:text-white underline underline-offset-2">Keratin Treatment in Ghaziabad</a></li>
+                        <li><a href="/facial-ghaziabad/" class="hover:text-white underline underline-offset-2">Facials in Ghaziabad</a></li>
+                        <li><a href="/#packages" class="hover:text-white underline underline-offset-2">Packages &amp; Prices</a></li>
+                        <li><a href="/faq/" class="hover:text-white underline underline-offset-2">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="font-display text-white text-base mb-4">Legal</h2>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="/privacy-policy/" class="hover:text-white underline underline-offset-2">Privacy Policy</a></li>
+                        <li><a href="/terms/" class="hover:text-white underline underline-offset-2">Terms &amp; Conditions</a></li>
+                        <li><a href="/cookie-policy/" class="hover:text-white underline underline-offset-2">Cookie Policy</a></li>
+                        <li><a href="/refund-policy/" class="hover:text-white underline underline-offset-2">Cancellation &amp; Refund Policy</a></li>
+                        <li><a href="/accessibility/" class="hover:text-white underline underline-offset-2">Accessibility</a></li>
                     </ul>
                 </div>
             </div>
-            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mt-12 pt-8 border-t border-white/10">
-                <p class="text-xs">© 2026 The Blossom Studios, Ghaziabad. All rights reserved.</p>
-                <a href="https://www.instagram.com/the_blossom_studios/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border border-white/10 hover:border-rose-gold hover:bg-rose-gold/10 hover:text-rose-gold flex items-center justify-center transition-all duration-300" aria-label="The Blossom Studios on Instagram">
-                    <span class="iconify text-lg" data-icon="mdi:instagram"></span>
+            <div class="mt-12 pt-8 border-t border-white/10 grid gap-6 sm:grid-cols-[1fr_auto] items-start">
+                <div class="text-xs leading-relaxed space-y-1.5">
+                    <p>&copy; 2026 The Blossom Studios, Nehru Nagar, Ghaziabad. All rights reserved. Website: <a href="https://theblossomstudios.com/" class="underline underline-offset-2 hover:text-white">theblossomstudios.com</a>.</p>
+                    <p>Prices are in Indian rupees (INR) and are confirmed at booking. Service results vary from person to person.</p>
+                    <p>Names of third-party brands and products mentioned on this site belong to their respective owners; we are not affiliated with or endorsed by them.</p>
+                </div>
+                <a href="https://www.instagram.com/the_blossom_studios/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 rounded-full border border-white/20 hover:border-white hover:bg-white/10 hover:text-white flex items-center justify-center" aria-label="The Blossom Studios on Instagram (opens in a new tab)">
+                    <svg class="icon text-lg" aria-hidden="true"><use href="/assets/icons.svg#instagram"/></svg>
                 </a>
-                <p class="text-xs">Made with <span class="text-rose-gold">♥</span> in Ghaziabad</p>
             </div>
         </div>
     </footer>
 
     <!-- ===== BACK TO TOP ===== -->
     <button id="backToTop" class="back-to-top fixed bottom-6 right-6 z-50 w-12 h-12 rounded-full bg-rose-gold hover:bg-rose-gold-dark text-white shadow-lg shadow-rose-gold/25 flex items-center justify-center transition-all duration-300 active:scale-90" aria-label="Back to top">
-        <span class="iconify text-xl" data-icon="mdi:chevron-up"></span>
+        <svg class="icon text-xl" aria-hidden="true"><use href="/assets/icons.svg#chevron-up"/></svg>
     </button>
 
     <!-- ===== JAVASCRIPT ===== -->
     <script>
-        // Offer Banner
-        const offers = [
-            { badge: "Offer", text: "Get <span class='offer-highlight'>UPTO 10% OFF</span> if you <span class='offer-highlight'>BOOK NOW!</span>", link: "Book Now" },
-            { badge: "Referral", text: "Refer <span class='offer-highlight'>FRIENDS</span> and get exciting <span class='offer-highlight'>REWARDS!</span>", link: "Refer Now" },
-        ];
-        const offerIcons = ["🔥", "🎁"];
-        function buildItem(offer, index) {
-            return `<div class="offer-item">
-                <span class="icon-offer">${offerIcons[index % offerIcons.length]}</span>
-                <span class="offer-badge">${offer.badge}</span>
-                <span class="offer-text">${offer.text}</span>
-                <span class="offer-link">${offer.link} →</span>
-                <span class="offer-separator"></span>
-            </div>`;
-        }
-        const track = document.getElementById('offerTrack');
-        let offerHtml = '';
-        for (let r = 0; r < 4; r++) {
-            offers.forEach((offer, i) => { offerHtml += buildItem(offer, i); });
-        }
-        track.innerHTML = offerHtml;
-        track.style.animationDuration = '22s';
 
         // Mobile Menu
         const menuBtn = document.getElementById('menuBtn');
@@ -807,18 +734,26 @@
         const mobileMenu = document.getElementById('mobileMenu');
         const mobileLinks = document.querySelectorAll('.mobile-link');
 
-        menuBtn.addEventListener('click', () => {
+        function openMenu() {
+            mobileMenu.removeAttribute('inert');
             mobileMenu.classList.add('open');
+            menuBtn.setAttribute('aria-expanded', 'true');
             document.body.style.overflow = 'hidden';
-        });
-        closeMenuBtn.addEventListener('click', () => {
+            closeMenuBtn.focus();
+        }
+        function closeMenu(returnFocus) {
             mobileMenu.classList.remove('open');
+            mobileMenu.setAttribute('inert', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
             document.body.style.overflow = '';
+            if (returnFocus) menuBtn.focus();
+        }
+        menuBtn.addEventListener('click', openMenu);
+        closeMenuBtn.addEventListener('click', () => closeMenu(true));
+        mobileLinks.forEach(link => link.addEventListener('click', () => closeMenu(false)));
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && mobileMenu.classList.contains('open')) closeMenu(true);
         });
-        mobileLinks.forEach(link => link.addEventListener('click', () => {
-            mobileMenu.classList.remove('open');
-            document.body.style.overflow = '';
-        }));
 
         // Navbar scroll effect
         const navbar = document.getElementById('navbar');
@@ -850,9 +785,11 @@
         // Live open/closed status
         function updateLiveStatus() {
             const el = document.getElementById('liveStatus');
-            const now = new Date();
-            const day = now.getDay();
-            const mins = now.getHours() * 60 + now.getMinutes();
+            // Salon hours are in India time, whatever the visitor's own time zone
+            const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+            const part = t => parts.find(p => p.type === t).value;
+            const day = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[part('weekday')];
+            const mins = (parseInt(part('hour'), 10) % 24) * 60 + parseInt(part('minute'), 10);
             const openMins = 10 * 60 + 30;
             const closeMins = 19 * 60;
             const isThursday = day === 4;
@@ -865,23 +802,23 @@
                 el.innerHTML = `
                     <div class="flex items-center gap-2.5 flex-wrap">
                         <span class="status-dot open"></span>
-                        <span class="text-green-400 text-sm font-medium">Currently Open</span>
+                        <span class="text-green-400 text-sm font-medium">Currently open (India time)</span>
                         <span class="text-white/30">·</span>
-                        <span class="text-white/50 text-sm">Closes in ${rh}h ${rm}m</span>
+                        <span class="text-white/80 text-sm">Closes in ${rh}h ${rm}m</span>
                     </div>`;
             } else if (isThursday) {
                 el.innerHTML = `
                     <div class="flex items-center gap-2.5">
                         <span class="status-dot closed"></span>
-                        <span class="text-red-400 text-sm font-medium">Closed on Thursdays</span>
+                        <span class="text-red-300 text-sm font-medium">Closed on Thursdays</span>
                     </div>`;
             } else {
                 el.innerHTML = `
                     <div class="flex items-center gap-2.5 flex-wrap">
                         <span class="status-dot closed"></span>
-                        <span class="text-red-400 text-sm font-medium">Currently Closed</span>
+                        <span class="text-red-300 text-sm font-medium">Currently closed (India time)</span>
                         <span class="text-white/30">·</span>
-                        <span class="text-white/50 text-sm">Opens at 10:30 AM</span>
+                        <span class="text-white/80 text-sm">Opens at 10:30 AM</span>
                     </div>`;
             }
         }
@@ -910,6 +847,28 @@
             if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
             btn.addEventListener('click', (e) => { e.stopPropagation(); started = false; tryPlay(); });
             v.addEventListener('playing', () => { started = true; btn.hidden = true; });
+            // Pause / play control (WCAG 2.2.2): always available, keyboard accessible
+            const t = document.getElementById('heroToggle');
+            const PAUSE = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>';
+            const PLAY = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+            const sync = () => { const on = !v.paused; t.setAttribute('aria-label', on ? 'Pause video' : 'Play video'); t.innerHTML = on ? PAUSE : PLAY; };
+            t.addEventListener('click', () => {
+                if (v.paused) { started = true; if (!v.getAttribute('src')) v.src = v.dataset.src; v.play().catch(() => {}); } else { started = true; v.pause(); }
+            });
+            v.addEventListener('play', sync); v.addEventListener('pause', sync); sync();
+        })();
+
+        // Map: load Google Maps only when the visitor asks for it
+        (function () {
+            const box = document.getElementById('mapBox'), b = document.getElementById('loadMap');
+            if (!box || !b) return;
+            b.addEventListener('click', () => {
+                const f = document.createElement('iframe');
+                f.src = box.dataset.src; f.title = 'Map showing The Blossom Studios in Nehru Nagar, Ghaziabad';
+                f.allowFullscreen = true; f.referrerPolicy = 'no-referrer-when-downgrade';
+                f.className = 'w-full h-full'; f.style.border = '0';
+                box.replaceChildren(f); box.classList.remove('flex', 'p-8', 'gap-4'); f.focus();
+            });
         })();
 
         // Gallery lightbox

@@ -1,0 +1,10 @@
+Third-party material served from this website
+
+Fonts (self-hosted, SIL Open Font License 1.1)
+- Inter (c) The Inter Project Authors, https://github.com/rsms/inter
+- Playfair Display (c) The Playfair Display Project Authors, https://github.com/clauswilke/playfair
+  Packaged via Fontsource (@fontsource-variable/inter, @fontsource-variable/playfair-display).
+
+Icons (self-hosted SVG sprite)
+- Material Design Icons by Pictogrammers (Apache License 2.0), https://pictogrammers.com/library/mdi/
+  Packaged via @iconify-json/mdi.
