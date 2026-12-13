@@ -9,5 +9,5 @@ Single-page site: services, 7 combo packages with WhatsApp booking, live open/cl
 ## SEO / build notes
 - Styles: Tailwind is compiled, not loaded from the CDN. After changing classes in any HTML file run:
   `npx tailwindcss@3 -i assets/css/input.css -o assets/css/styles.css --minify`
-- Pages: `/` (home), `/bridal-makeup-ghaziabad/`, `/keratin-treatment-ghaziabad/`, `/facial-ghaziabad/`, `/faq/`
+- Pages: `/` (home), `/bridal-makeup-ghaziabad/`, `/party-makeup-ghaziabad/`, `/keratin-treatment-ghaziabad/`, `/hair-spa-ghaziabad/`, `/hair-colour-highlights-ghaziabad/`, `/haircut-ghaziabad/`, `/facial-ghaziabad/`, `/waxing-threading-ghaziabad/`, `/manicure-pedicure-ghaziabad/`, `/salon-packages-ghaziabad/`, `/faq/`
 - Images live in `/images` (WebP). `robots.txt` and `sitemap.xml` are at the root; add any new page to `sitemap.xml`.
